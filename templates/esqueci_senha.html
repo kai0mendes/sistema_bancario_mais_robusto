@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Recuperar acesso</h2>
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>CPF: <input name="cpf" required></label>
+    <button type="submit">Enviar código</button>
+  </form>
+{% endblock %}

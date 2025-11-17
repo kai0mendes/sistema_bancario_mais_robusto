@@ -1,0 +1,40 @@
+
+{% extends "base.html" %}
+{% block content %}
+  <h2>Olá, {{ usuario.nome }}</h2>
+  <p>Agência: {{ conta.agencia }} | Conta: {{ conta.numero_conta }}</p>
+  {% if usuario.notificacoes and usuario.notificacoes|length > 0 %}
+  <h3>Notificações</h3>
+  <ul class="messages">
+    {% for n in usuario.notificacoes %}
+    <li>{{ n.data }} - {{ n.mensagem }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  <h3>Operações</h3>
+  <div class="widget-transparent">
+    <h3>Olá, que bom ter você de volta, {{ usuario.nome }}!</h3>
+    <p>Seu saldo atual é de R$ {{ '%.2f'|format(conta.saldo) }}.</p>
+    <div class="actions">
+      <a class="btn" href="{{ url_for('extrato') }}">Acessar extrato</a>
+      <a class="btn outline" href="{{ url_for('dashboard') }}">Atualizar</a>
+    </div>
+  </div>
+  <form method="post" action="{{ url_for('depositar') }}">
+    <input type="hidden" name="csrf_token" value="{{ session.get('csrf_token') }}">
+    <label>Valor depósito: <input name="valor" required></label>
+    <button type="submit">Depositar</button>
+  </form>
+  <form method="post" action="{{ url_for('sacar') }}">
+    <input type="hidden" name="csrf_token" value="{{ session.get('csrf_token') }}">
+    <label>Valor saque: <input name="valor" required></label>
+    <button type="submit">Sacar</button>
+  </form>
+  <form method="post" action="{{ url_for('transferir') }}">
+    <input type="hidden" name="csrf_token" value="{{ session.get('csrf_token') }}">
+    <label>Conta destino: <input name="destino" required></label>
+    <label>Valor transferência: <input name="valor" required></label>
+    <button type="submit">Transferir</button>
+  </form>
+  <p><a href="{{ url_for('extrato') }}">Ver extrato</a></p>
+{% endblock %}

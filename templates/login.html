@@ -1,0 +1,15 @@
+
+{% extends "base.html" %}
+{% block content %}
+  <h2>Login</h2>
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>CPF: <input name="cpf" required></label><br>
+    <label>Senha: <input name="senha" type="password" required></label><br>
+    <button type="submit">Entrar</button>
+  </form>
+  <p><a href="{{ url_for('esqueci_senha') }}">Esqueceu a senha?</a></p>
+  {% if hint_cadastro %}
+    <p>Não possui cadastro? <a href="{{ url_for('cadastro') }}">Criar conta</a></p>
+  {% endif %}
+{% endblock %}

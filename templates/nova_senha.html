@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Definir nova senha</h2>
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>Nova senha: <input name="senha" type="password" required></label>
+    <button type="submit">Salvar senha</button>
+  </form>
+{% endblock %}

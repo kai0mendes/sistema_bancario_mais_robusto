@@ -1,0 +1,47 @@
+
+{% extends "base.html" %}
+{% block content %}
+  <h2>Criar Conta</h2>
+  <div id="messages" aria-live="polite" role="alert">
+    {% if error_message %}
+      <div class="alert error">{{ error_message }}</div>
+    {% endif %}
+    {% if success_message %}
+      <div class="alert success">{{ success_message }}</div>
+    {% endif %}
+  </div>
+  <form id="cadastro-form" method="post" novalidate>
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>Nome: <input name="nome" id="nome" required></label><br>
+    <label>Data de Nascimento (DD/MM/AAAA): <input name="data_nascimento" id="data_nascimento" required></label><br>
+    <label>CPF: <input name="cpf" id="cpf" value="{{ cpf_value or '' }}" {% if cpf_error %}class="input-error" aria-invalid="true"{% endif %} required></label><br>
+    <small id="cpf-status" class="help"></small>
+    <label>Endereço: <input name="endereco" id="endereco"></label><br>
+    <label>Senha: <input name="senha" id="senha" type="password" required></label><br>
+    <button type="submit">Criar Conta</button>
+  </form>
+  <script>
+  const cpfInput = document.getElementById('cpf');
+  const statusEl = document.getElementById('cpf-status');
+  function normalizarCPF(v){ return (v||'').replace(/[^0-9]/g,''); }
+  async function checarCPF(){
+    const cpf = normalizarCPF(cpfInput.value);
+    if(cpf.length !== 11){ statusEl.textContent = 'CPF deve ter 11 dígitos'; cpfInput.classList.add('input-error'); return; }
+    try{
+      const res = await fetch('/api/check_cpf?cpf=' + cpf);
+      const j = await res.json();
+      if(j.existe){ statusEl.textContent = 'Este CPF já possui uma conta vinculada em nosso sistema'; cpfInput.classList.add('input-error'); }
+      else{ statusEl.textContent = 'CPF disponível'; cpfInput.classList.remove('input-error'); }
+    }catch(e){ statusEl.textContent = 'Não foi possível verificar o CPF agora'; }
+  }
+  cpfInput.addEventListener('blur', checarCPF);
+  cpfInput.addEventListener('input', function(){ statusEl.textContent=''; cpfInput.classList.remove('input-error'); });
+
+  {% if auto_redirect_login|default(false) %}
+  (function(){
+    ['nome','data_nascimento','cpf','endereco','senha'].forEach(id=>{ const el=document.getElementById(id); if(el) el.value=''; });
+    setTimeout(function(){ window.location.href = "{{ url_for('login') }}"; }, 3000);
+  })();
+  {% endif %}
+  </script>
+{% endblock %}

@@ -1,0 +1,940 @@
+2025-11-17 01:12:02,673  * Debugger is active!
+2025-11-17 01:12:03,016  * Debugger is active!
+2025-11-17 01:12:03,779  * Debugger PIN: 200-737-660
+2025-11-17 01:12:03,950  * Debugger is active!
+2025-11-17 01:12:05,183  * Debugger PIN: 897-874-751
+2025-11-17 01:12:05,440  * Debugger PIN: 128-804-194
+2025-11-17 01:12:47,664 127.0.0.1 - - [17/Nov/2025 01:12:47] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:12:49,194 127.0.0.1 - - [17/Nov/2025 01:12:49] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 01:12:49,560 127.0.0.1 - - [17/Nov/2025 01:12:49] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:12:51,175 127.0.0.1 - - [17/Nov/2025 01:12:51] "GET /?ide_webview_request_time=1763352276446 HTTP/1.1" 200 -
+2025-11-17 01:12:52,408 127.0.0.1 - - [17/Nov/2025 01:12:52] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:12:53,582 127.0.0.1 - - [17/Nov/2025 01:12:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:12:53,857 127.0.0.1 - - [17/Nov/2025 01:12:53] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:17:22,145 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5051
+ * Running on http://192.168.3.206:5051
+2025-11-17 01:17:22,146 [33mPress CTRL+C to quit[0m
+2025-11-17 01:17:22,147  * Restarting with stat
+2025-11-17 01:17:22,991  * Debugger is active!
+2025-11-17 01:17:23,516  * Debugger PIN: 128-804-194
+2025-11-17 01:17:27,579 127.0.0.1 - - [17/Nov/2025 01:17:27] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:17:27,913 127.0.0.1 - - [17/Nov/2025 01:17:27] "GET /?ide_webview_request_time=1763353047770 HTTP/1.1" 200 -
+2025-11-17 01:17:29,497 127.0.0.1 - - [17/Nov/2025 01:17:29] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 01:17:29,812 127.0.0.1 - - [17/Nov/2025 01:17:29] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:17:32,008 127.0.0.1 - - [17/Nov/2025 01:17:32] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 01:17:32,042 127.0.0.1 - - [17/Nov/2025 01:17:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:17:32,115 127.0.0.1 - - [17/Nov/2025 01:17:32] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:17:35,511 127.0.0.1 - - [17/Nov/2025 01:17:35] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:17:35,586 127.0.0.1 - - [17/Nov/2025 01:17:35] "GET /?ide_webview_request_time=1763353055574 HTTP/1.1" 200 -
+2025-11-17 01:17:36,355 127.0.0.1 - - [17/Nov/2025 01:17:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:17:36,472 127.0.0.1 - - [17/Nov/2025 01:17:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:17:36,582 127.0.0.1 - - [17/Nov/2025 01:17:36] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:17:38,351 127.0.0.1 - - [17/Nov/2025 01:17:38] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 01:17:38,392 127.0.0.1 - - [17/Nov/2025 01:17:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:17:38,458 127.0.0.1 - - [17/Nov/2025 01:17:38] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:17:57,768 127.0.0.1 - - [17/Nov/2025 01:17:57] "[33mGET /api/check_cpf?cpf=70995130442 HTTP/1.1[0m" 404 -
+2025-11-17 01:18:13,268 Tentativa de cadastro com CPF duplicado: 70995130442
+2025-11-17 01:18:13,269 127.0.0.1 - - [17/Nov/2025 01:18:13] "POST /cadastro HTTP/1.1" 200 -
+2025-11-17 01:18:13,310 127.0.0.1 - - [17/Nov/2025 01:18:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:18:13,425 127.0.0.1 - - [17/Nov/2025 01:18:13] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:18:19,704 127.0.0.1 - - [17/Nov/2025 01:18:19] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:18:19,779 127.0.0.1 - - [17/Nov/2025 01:18:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:18:19,873 127.0.0.1 - - [17/Nov/2025 01:18:19] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:18:30,484 127.0.0.1 - - [17/Nov/2025 01:18:30] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 01:18:30,507 127.0.0.1 - - [17/Nov/2025 01:18:30] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:18:30,546 127.0.0.1 - - [17/Nov/2025 01:18:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:18:30,611 127.0.0.1 - - [17/Nov/2025 01:18:30] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:18:34,977 127.0.0.1 - - [17/Nov/2025 01:18:34] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:18:35,037 127.0.0.1 - - [17/Nov/2025 01:18:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:18:35,084 127.0.0.1 - - [17/Nov/2025 01:18:35] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:18:35,877 127.0.0.1 - - [17/Nov/2025 01:18:35] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 01:18:35,921 127.0.0.1 - - [17/Nov/2025 01:18:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:18:35,988 127.0.0.1 - - [17/Nov/2025 01:18:35] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:18:36,474 127.0.0.1 - - [17/Nov/2025 01:18:36] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:18:36,516 127.0.0.1 - - [17/Nov/2025 01:18:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:18:36,570 127.0.0.1 - - [17/Nov/2025 01:18:36] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:21:02,033  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/utils/seguranca.py', reloading
+2025-11-17 01:21:05,797  * Debugger is active!
+2025-11-17 01:21:06,394  * Debugger PIN: 897-874-751
+2025-11-17 01:21:08,481  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:21:08,526  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:21:09,431  * Restarting with stat
+2025-11-17 01:21:12,101  * Debugger is active!
+2025-11-17 01:21:12,167  * Debugger is active!
+2025-11-17 01:21:12,681  * Debugger PIN: 128-804-194
+2025-11-17 01:21:12,776  * Debugger PIN: 897-874-751
+2025-11-17 01:21:17,853  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/app.py', reloading
+2025-11-17 01:21:17,864  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/app.py', reloading
+2025-11-17 01:21:19,010  * Restarting with stat
+2025-11-17 01:21:22,023  * Debugger is active!
+2025-11-17 01:21:22,034  * Debugger is active!
+2025-11-17 01:21:22,452  * Debugger PIN: 897-874-751
+2025-11-17 01:21:22,455  * Debugger PIN: 128-804-194
+2025-11-17 01:22:20,158 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5052
+ * Running on http://192.168.3.206:5052
+2025-11-17 01:22:20,160 [33mPress CTRL+C to quit[0m
+2025-11-17 01:22:20,215  * Restarting with stat
+2025-11-17 01:22:22,031  * Debugger is active!
+2025-11-17 01:22:22,582  * Debugger PIN: 128-804-194
+2025-11-17 01:22:25,743 127.0.0.1 - - [17/Nov/2025 01:22:25] "GET /?ide_webview_request_time=1763353345642 HTTP/1.1" 200 -
+2025-11-17 01:22:26,584 127.0.0.1 - - [17/Nov/2025 01:22:26] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:22:27,620 127.0.0.1 - - [17/Nov/2025 01:22:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:22:27,862 127.0.0.1 - - [17/Nov/2025 01:22:27] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:22:28,301 127.0.0.1 - - [17/Nov/2025 01:22:28] "GET /?ide_webview_request_time=1763353345642 HTTP/1.1" 200 -
+2025-11-17 01:22:29,205 127.0.0.1 - - [17/Nov/2025 01:22:29] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 01:22:29,445 127.0.0.1 - - [17/Nov/2025 01:22:29] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:22:31,151 127.0.0.1 - - [17/Nov/2025 01:22:31] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:22:31,208 127.0.0.1 - - [17/Nov/2025 01:22:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:22:31,285 127.0.0.1 - - [17/Nov/2025 01:22:31] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:22:33,507 127.0.0.1 - - [17/Nov/2025 01:22:33] "GET /?ide_webview_request_time=1763353353447 HTTP/1.1" 200 -
+2025-11-17 01:22:34,273 127.0.0.1 - - [17/Nov/2025 01:22:34] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 01:22:34,533 127.0.0.1 - - [17/Nov/2025 01:22:34] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:22:35,623 127.0.0.1 - - [17/Nov/2025 01:22:35] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:22:35,678 127.0.0.1 - - [17/Nov/2025 01:22:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:22:35,748 127.0.0.1 - - [17/Nov/2025 01:22:35] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:22:48,727 Falha verificando scrypt: Non-hexadecimal digit found
+2025-11-17 01:22:48,732 Login CPF=70995130442 sucesso=False
+2025-11-17 01:22:48,736 127.0.0.1 - - [17/Nov/2025 01:22:48] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 01:22:48,755 127.0.0.1 - - [17/Nov/2025 01:22:48] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:22:48,796 127.0.0.1 - - [17/Nov/2025 01:22:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:22:48,888 127.0.0.1 - - [17/Nov/2025 01:22:48] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:26:09,520 127.0.0.1 - - [17/Nov/2025 01:26:09] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:26:09,537 127.0.0.1 - - [17/Nov/2025 01:26:09] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:26:10,897 127.0.0.1 - - [17/Nov/2025 01:26:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:26:11,155 127.0.0.1 - - [17/Nov/2025 01:26:11] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:26:13,815 127.0.0.1 - - [17/Nov/2025 01:26:13] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:26:15,063 127.0.0.1 - - [17/Nov/2025 01:26:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:26:15,341 127.0.0.1 - - [17/Nov/2025 01:26:15] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:26:24,488 127.0.0.1 - - [17/Nov/2025 01:26:24] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 01:26:25,473 127.0.0.1 - - [17/Nov/2025 01:26:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:26:25,659 127.0.0.1 - - [17/Nov/2025 01:26:25] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:27:31,386  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:27:34,930  * Debugger is active!
+2025-11-17 01:27:35,252  * Debugger PIN: 897-874-751
+2025-11-17 01:27:39,327  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/app.py', reloading
+2025-11-17 01:27:42,080  * Debugger is active!
+2025-11-17 01:27:42,338  * Debugger PIN: 897-874-751
+2025-11-17 01:27:47,397  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:27:50,094  * Debugger is active!
+2025-11-17 01:27:50,577  * Debugger PIN: 897-874-751
+2025-11-17 01:29:51,563 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5053
+ * Running on http://192.168.3.206:5053
+2025-11-17 01:29:51,564 [33mPress CTRL+C to quit[0m
+2025-11-17 01:29:51,567  * Restarting with stat
+2025-11-17 01:29:52,437  * Debugger is active!
+2025-11-17 01:29:53,041  * Debugger PIN: 128-804-194
+2025-11-17 01:29:56,013 127.0.0.1 - - [17/Nov/2025 01:29:56] "GET /?ide_webview_request_time=1763353795914 HTTP/1.1" 200 -
+2025-11-17 01:29:57,344 127.0.0.1 - - [17/Nov/2025 01:29:57] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 01:29:57,775 127.0.0.1 - - [17/Nov/2025 01:29:57] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:30:00,116 127.0.0.1 - - [17/Nov/2025 01:30:00] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:30:00,170 127.0.0.1 - - [17/Nov/2025 01:30:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:30:00,275 127.0.0.1 - - [17/Nov/2025 01:30:00] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:30:10,571 127.0.0.1 - - [17/Nov/2025 01:30:10] "GET /?ide_webview_request_time=1763353810512 HTTP/1.1" 200 -
+2025-11-17 01:30:11,396 127.0.0.1 - - [17/Nov/2025 01:30:11] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 01:30:11,915 127.0.0.1 - - [17/Nov/2025 01:30:11] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:30:13,441 127.0.0.1 - - [17/Nov/2025 01:30:13] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:30:13,489 127.0.0.1 - - [17/Nov/2025 01:30:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:30:13,554 127.0.0.1 - - [17/Nov/2025 01:30:13] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:30:27,846 Falha verificando scrypt: Non-hexadecimal digit found
+2025-11-17 01:30:27,847 Login CPF=70995130442 sucesso=False
+2025-11-17 01:30:27,849 127.0.0.1 - - [17/Nov/2025 01:30:27] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 01:30:27,858 127.0.0.1 - - [17/Nov/2025 01:30:27] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:30:27,896 127.0.0.1 - - [17/Nov/2025 01:30:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:30:27,961 127.0.0.1 - - [17/Nov/2025 01:30:27] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:30:32,358 127.0.0.1 - - [17/Nov/2025 01:30:32] "GET / HTTP/1.1" 200 -
+2025-11-17 01:30:32,398 127.0.0.1 - - [17/Nov/2025 01:30:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:30:32,460 127.0.0.1 - - [17/Nov/2025 01:30:32] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:30:33,037 127.0.0.1 - - [17/Nov/2025 01:30:33] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 01:30:33,084 127.0.0.1 - - [17/Nov/2025 01:30:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:30:33,138 127.0.0.1 - - [17/Nov/2025 01:30:33] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:30:47,792 127.0.0.1 - - [17/Nov/2025 01:30:47] "GET /?ide_webview_request_time=1763353847767 HTTP/1.1" 200 -
+2025-11-17 01:30:47,881 127.0.0.1 - - [17/Nov/2025 01:30:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:30:47,930 127.0.0.1 - - [17/Nov/2025 01:30:47] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:30:48,785 127.0.0.1 - - [17/Nov/2025 01:30:48] "GET /?ide_webview_request_time=1763353848754 HTTP/1.1" 200 -
+2025-11-17 01:30:48,806 127.0.0.1 - - [17/Nov/2025 01:30:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:30:49,036 127.0.0.1 - - [17/Nov/2025 01:30:49] "GET /?ide_webview_request_time=1763353849013 HTTP/1.1" 200 -
+2025-11-17 01:30:49,066 127.0.0.1 - - [17/Nov/2025 01:30:49] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:30:49,091 127.0.0.1 - - [17/Nov/2025 01:30:49] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:30:49,270 127.0.0.1 - - [17/Nov/2025 01:30:49] "GET /?ide_webview_request_time=1763353849259 HTTP/1.1" 200 -
+2025-11-17 01:30:49,324 127.0.0.1 - - [17/Nov/2025 01:30:49] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:30:49,342 127.0.0.1 - - [17/Nov/2025 01:30:49] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:30:49,412 127.0.0.1 - - [17/Nov/2025 01:30:49] "GET /?ide_webview_request_time=1763353849401 HTTP/1.1" 200 -
+2025-11-17 01:30:49,440 127.0.0.1 - - [17/Nov/2025 01:30:49] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:30:49,466 127.0.0.1 - - [17/Nov/2025 01:30:49] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:30:51,558 127.0.0.1 - - [17/Nov/2025 01:30:51] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:30:51,601 127.0.0.1 - - [17/Nov/2025 01:30:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:30:51,689 127.0.0.1 - - [17/Nov/2025 01:30:51] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:31:01,437 Falha verificando scrypt: Non-hexadecimal digit found
+2025-11-17 01:31:01,437 Login CPF=70995130442 sucesso=False
+2025-11-17 01:31:01,438 127.0.0.1 - - [17/Nov/2025 01:31:01] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 01:31:01,459 127.0.0.1 - - [17/Nov/2025 01:31:01] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:31:01,500 127.0.0.1 - - [17/Nov/2025 01:31:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:31:01,604 127.0.0.1 - - [17/Nov/2025 01:31:01] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:31:13,169 Falha verificando scrypt: Non-hexadecimal digit found
+2025-11-17 01:31:13,171 Login CPF=70995130442 sucesso=False
+2025-11-17 01:31:13,172 127.0.0.1 - - [17/Nov/2025 01:31:13] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 01:31:13,185 127.0.0.1 - - [17/Nov/2025 01:31:13] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:31:13,241 127.0.0.1 - - [17/Nov/2025 01:31:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:31:13,314 127.0.0.1 - - [17/Nov/2025 01:31:13] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:35:52,324  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:35:52,698  * Restarting with stat
+2025-11-17 01:35:52,908  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:35:56,384  * Debugger is active!
+2025-11-17 01:35:56,628  * Debugger is active!
+2025-11-17 01:35:56,912  * Debugger PIN: 128-804-194
+2025-11-17 01:35:57,068  * Debugger PIN: 897-874-751
+2025-11-17 01:36:03,060  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:36:03,156  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:36:03,691  * Restarting with stat
+2025-11-17 01:36:06,014  * Debugger is active!
+2025-11-17 01:36:06,023  * Debugger is active!
+2025-11-17 01:36:06,430  * Debugger PIN: 897-874-751
+2025-11-17 01:36:06,432  * Debugger PIN: 128-804-194
+2025-11-17 01:36:13,527  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:36:13,578  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:36:13,994  * Restarting with stat
+2025-11-17 01:36:16,402  * Debugger is active!
+2025-11-17 01:36:16,463  * Debugger is active!
+2025-11-17 01:36:16,876  * Debugger PIN: 897-874-751
+2025-11-17 01:36:16,986  * Debugger PIN: 128-804-194
+2025-11-17 01:36:27,023  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:36:27,189  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:36:27,799  * Restarting with stat
+2025-11-17 01:36:31,126  * Debugger is active!
+2025-11-17 01:36:31,336  * Debugger is active!
+2025-11-17 01:36:31,884  * Debugger PIN: 897-874-751
+2025-11-17 01:36:32,006  * Debugger PIN: 128-804-194
+2025-11-17 01:36:38,149 127.0.0.1 - - [17/Nov/2025 01:36:38] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 01:36:38,189 127.0.0.1 - - [17/Nov/2025 01:36:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:36:38,249 127.0.0.1 - - [17/Nov/2025 01:36:38] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:36:51,368 127.0.0.1 - - [17/Nov/2025 01:36:51] "[33mGET /api/check_cpf?cpf=70995130442 HTTP/1.1[0m" 404 -
+2025-11-17 01:37:03,692 Tentativa de cadastro com CPF duplicado: 70995130442
+2025-11-17 01:37:03,693 127.0.0.1 - - [17/Nov/2025 01:37:03] "POST /cadastro HTTP/1.1" 200 -
+2025-11-17 01:37:03,755 127.0.0.1 - - [17/Nov/2025 01:37:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:37:03,828 127.0.0.1 - - [17/Nov/2025 01:37:03] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:37:07,031 127.0.0.1 - - [17/Nov/2025 01:37:07] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:37:07,075 127.0.0.1 - - [17/Nov/2025 01:37:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:37:07,128 127.0.0.1 - - [17/Nov/2025 01:37:07] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:37:24,236 Falha verificando scrypt: Non-hexadecimal digit found
+2025-11-17 01:37:24,237 Login CPF=70995130442 sucesso=False
+2025-11-17 01:37:24,245 127.0.0.1 - - [17/Nov/2025 01:37:24] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 01:37:24,262 127.0.0.1 - - [17/Nov/2025 01:37:24] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:37:24,305 127.0.0.1 - - [17/Nov/2025 01:37:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:37:24,393 127.0.0.1 - - [17/Nov/2025 01:37:24] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:37:26,638 127.0.0.1 - - [17/Nov/2025 01:37:26] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 01:37:26,665 127.0.0.1 - - [17/Nov/2025 01:37:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:37:26,855 127.0.0.1 - - [17/Nov/2025 01:37:26] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:37:27,206 127.0.0.1 - - [17/Nov/2025 01:37:27] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:37:27,271 127.0.0.1 - - [17/Nov/2025 01:37:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:37:27,304 127.0.0.1 - - [17/Nov/2025 01:37:27] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:37:27,909 127.0.0.1 - - [17/Nov/2025 01:37:27] "GET / HTTP/1.1" 200 -
+2025-11-17 01:37:27,954 127.0.0.1 - - [17/Nov/2025 01:37:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:37:27,997 127.0.0.1 - - [17/Nov/2025 01:37:27] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:37:28,296 127.0.0.1 - - [17/Nov/2025 01:37:28] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:37:28,354 127.0.0.1 - - [17/Nov/2025 01:37:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:37:28,420 127.0.0.1 - - [17/Nov/2025 01:37:28] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:37:30,175 127.0.0.1 - - [17/Nov/2025 01:37:30] "GET / HTTP/1.1" 200 -
+2025-11-17 01:37:30,230 127.0.0.1 - - [17/Nov/2025 01:37:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:37:30,289 127.0.0.1 - - [17/Nov/2025 01:37:30] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:37:31,272 127.0.0.1 - - [17/Nov/2025 01:37:31] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 01:37:31,325 127.0.0.1 - - [17/Nov/2025 01:37:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:37:31,417 127.0.0.1 - - [17/Nov/2025 01:37:31] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:37:32,170 127.0.0.1 - - [17/Nov/2025 01:37:32] "GET / HTTP/1.1" 200 -
+2025-11-17 01:37:32,242 127.0.0.1 - - [17/Nov/2025 01:37:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:37:32,302 127.0.0.1 - - [17/Nov/2025 01:37:32] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:37:33,332 127.0.0.1 - - [17/Nov/2025 01:37:33] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 01:37:33,376 127.0.0.1 - - [17/Nov/2025 01:37:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:37:33,458 127.0.0.1 - - [17/Nov/2025 01:37:33] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:38:12,877 127.0.0.1 - - [17/Nov/2025 01:38:12] "[33mGET /api/check_cpf?cpf=98765432198 HTTP/1.1[0m" 404 -
+2025-11-17 01:38:18,162 127.0.0.1 - - [17/Nov/2025 01:38:18] "[33mGET /api/check_cpf?cpf=98765432198 HTTP/1.1[0m" 404 -
+2025-11-17 01:38:27,567 127.0.0.1 - - [17/Nov/2025 01:38:27] "POST /cadastro HTTP/1.1" 200 -
+2025-11-17 01:38:27,617 127.0.0.1 - - [17/Nov/2025 01:38:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:38:27,708 127.0.0.1 - - [17/Nov/2025 01:38:27] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:38:30,419 127.0.0.1 - - [17/Nov/2025 01:38:30] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:38:30,480 127.0.0.1 - - [17/Nov/2025 01:38:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:38:30,548 127.0.0.1 - - [17/Nov/2025 01:38:30] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:38:43,202 Login CPF=98765432198 sucesso=True
+2025-11-17 01:38:43,209 127.0.0.1 - - [17/Nov/2025 01:38:43] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 01:38:43,228 127.0.0.1 - - [17/Nov/2025 01:38:43] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:38:43,271 127.0.0.1 - - [17/Nov/2025 01:38:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:38:43,348 127.0.0.1 - - [17/Nov/2025 01:38:43] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:39:11,487  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/app.py', reloading
+2025-11-17 01:39:11,806  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/app.py', reloading
+2025-11-17 01:39:13,357  * Restarting with stat
+2025-11-17 01:39:15,872  * Debugger is active!
+2025-11-17 01:39:15,978  * Debugger is active!
+2025-11-17 01:39:16,280  * Debugger PIN: 897-874-751
+2025-11-17 01:39:16,389  * Debugger PIN: 128-804-194
+2025-11-17 01:39:19,856 127.0.0.1 - - [17/Nov/2025 01:39:19] "[32mPOST /depositar HTTP/1.1[0m" 302 -
+2025-11-17 01:39:19,892 127.0.0.1 - - [17/Nov/2025 01:39:19] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:39:19,964 127.0.0.1 - - [17/Nov/2025 01:39:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:39:20,030 127.0.0.1 - - [17/Nov/2025 01:39:20] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:39:39,650  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/tests/test_auth.py', reloading
+2025-11-17 01:39:39,971  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/tests/test_auth.py', reloading
+2025-11-17 01:39:40,703  * Restarting with stat
+2025-11-17 01:39:45,017  * Debugger is active!
+2025-11-17 01:39:45,413  * Debugger is active!
+2025-11-17 01:39:46,642  * Debugger PIN: 897-874-751
+2025-11-17 01:39:46,852  * Debugger PIN: 128-804-194
+2025-11-17 01:40:14,693 127.0.0.1 - - [17/Nov/2025 01:40:14] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:40:14,693 127.0.0.1 - - [17/Nov/2025 01:40:14] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:40:16,226 127.0.0.1 - - [17/Nov/2025 01:40:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:40:17,122 127.0.0.1 - - [17/Nov/2025 01:40:17] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:42:48,036 127.0.0.1 - - [17/Nov/2025 01:42:48] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:42:48,201 127.0.0.1 - - [17/Nov/2025 01:42:48] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:42:50,465 127.0.0.1 - - [17/Nov/2025 01:42:50] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:42:51,052 127.0.0.1 - - [17/Nov/2025 01:42:51] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:42:59,079 127.0.0.1 - - [17/Nov/2025 01:42:59] "GET /?ide_webview_request_time=1763354579035 HTTP/1.1" 200 -
+2025-11-17 01:42:59,124 127.0.0.1 - - [17/Nov/2025 01:42:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:42:59,188 127.0.0.1 - - [17/Nov/2025 01:42:59] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:43:01,917 127.0.0.1 - - [17/Nov/2025 01:43:01] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:43:02,003 127.0.0.1 - - [17/Nov/2025 01:43:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:43:02,065 127.0.0.1 - - [17/Nov/2025 01:43:02] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:43:04,493 127.0.0.1 - - [17/Nov/2025 01:43:04] "GET / HTTP/1.1" 200 -
+2025-11-17 01:43:04,548 127.0.0.1 - - [17/Nov/2025 01:43:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:43:04,649 127.0.0.1 - - [17/Nov/2025 01:43:04] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:43:05,856 127.0.0.1 - - [17/Nov/2025 01:43:05] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:43:05,912 127.0.0.1 - - [17/Nov/2025 01:43:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:43:05,975 127.0.0.1 - - [17/Nov/2025 01:43:05] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:43:06,829 127.0.0.1 - - [17/Nov/2025 01:43:06] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2025-11-17 01:43:06,847 127.0.0.1 - - [17/Nov/2025 01:43:06] "GET / HTTP/1.1" 200 -
+2025-11-17 01:43:06,885 127.0.0.1 - - [17/Nov/2025 01:43:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:43:06,948 127.0.0.1 - - [17/Nov/2025 01:43:06] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:43:08,475 127.0.0.1 - - [17/Nov/2025 01:43:08] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:43:08,527 127.0.0.1 - - [17/Nov/2025 01:43:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:43:08,590 127.0.0.1 - - [17/Nov/2025 01:43:08] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:43:21,234 Login CPF=98765432198 sucesso=True
+2025-11-17 01:43:21,239 127.0.0.1 - - [17/Nov/2025 01:43:21] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 01:43:21,287 127.0.0.1 - - [17/Nov/2025 01:43:21] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:43:21,319 127.0.0.1 - - [17/Nov/2025 01:43:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:43:21,396 127.0.0.1 - - [17/Nov/2025 01:43:21] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:43:42,159 127.0.0.1 - - [17/Nov/2025 01:43:42] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:43:42,265 127.0.0.1 - - [17/Nov/2025 01:43:42] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:43:44,136 127.0.0.1 - - [17/Nov/2025 01:43:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:43:44,842 127.0.0.1 - - [17/Nov/2025 01:43:44] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:43:56,453 127.0.0.1 - - [17/Nov/2025 01:43:56] "POST /transferir HTTP/1.1" 200 -
+2025-11-17 01:43:56,496 127.0.0.1 - - [17/Nov/2025 01:43:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:43:56,595 127.0.0.1 - - [17/Nov/2025 01:43:56] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:44:17,838 127.0.0.1 - - [17/Nov/2025 01:44:17] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 01:44:17,900 127.0.0.1 - - [17/Nov/2025 01:44:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:44:17,978 127.0.0.1 - - [17/Nov/2025 01:44:17] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:44:23,016 127.0.0.1 - - [17/Nov/2025 01:44:23] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:44:23,076 127.0.0.1 - - [17/Nov/2025 01:44:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:44:23,142 127.0.0.1 - - [17/Nov/2025 01:44:23] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:44:28,192 127.0.0.1 - - [17/Nov/2025 01:44:28] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2025-11-17 01:44:28,216 127.0.0.1 - - [17/Nov/2025 01:44:28] "GET / HTTP/1.1" 200 -
+2025-11-17 01:44:28,267 127.0.0.1 - - [17/Nov/2025 01:44:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:44:28,341 127.0.0.1 - - [17/Nov/2025 01:44:28] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:44:29,341 127.0.0.1 - - [17/Nov/2025 01:44:29] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:44:29,402 127.0.0.1 - - [17/Nov/2025 01:44:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:44:29,450 127.0.0.1 - - [17/Nov/2025 01:44:29] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:44:40,056 Falha verificando scrypt: Non-hexadecimal digit found
+2025-11-17 01:44:40,057 Login CPF=70995130442 sucesso=False
+2025-11-17 01:44:40,061 127.0.0.1 - - [17/Nov/2025 01:44:40] "POST /login HTTP/1.1" 200 -
+2025-11-17 01:44:40,107 127.0.0.1 - - [17/Nov/2025 01:44:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:44:40,175 127.0.0.1 - - [17/Nov/2025 01:44:40] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:44:44,608 127.0.0.1 - - [17/Nov/2025 01:44:44] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:44:44,653 127.0.0.1 - - [17/Nov/2025 01:44:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:44:44,742 127.0.0.1 - - [17/Nov/2025 01:44:44] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:45:44,196 127.0.0.1 - - [17/Nov/2025 01:45:44] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:45:44,318 127.0.0.1 - - [17/Nov/2025 01:45:44] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:45:45,911 127.0.0.1 - - [17/Nov/2025 01:45:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:45:46,143 127.0.0.1 - - [17/Nov/2025 01:45:46] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:45:54,348 Falha verificando scrypt: Non-hexadecimal digit found
+2025-11-17 01:45:54,349 Login CPF=12345678900 sucesso=False
+2025-11-17 01:45:54,361 127.0.0.1 - - [17/Nov/2025 01:45:54] "POST /login HTTP/1.1" 200 -
+2025-11-17 01:45:54,419 127.0.0.1 - - [17/Nov/2025 01:45:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:45:54,507 127.0.0.1 - - [17/Nov/2025 01:45:54] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:45:58,168 127.0.0.1 - - [17/Nov/2025 01:45:58] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 01:45:58,234 127.0.0.1 - - [17/Nov/2025 01:45:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:45:58,413 127.0.0.1 - - [17/Nov/2025 01:45:58] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:51:09,572  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/usuario.py', reloading
+2025-11-17 01:51:10,232  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/usuario.py', reloading
+2025-11-17 01:51:10,745  * Restarting with stat
+2025-11-17 01:51:13,312  * Debugger is active!
+2025-11-17 01:51:13,463  * Debugger is active!
+2025-11-17 01:51:14,004  * Debugger PIN: 128-804-194
+2025-11-17 01:51:14,150  * Debugger PIN: 897-874-751
+2025-11-17 01:51:25,319  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/utils/validadores.py', reloading
+2025-11-17 01:51:25,489  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/utils/validadores.py', reloading
+2025-11-17 01:51:25,889  * Restarting with stat
+2025-11-17 01:51:29,622  * Debugger is active!
+2025-11-17 01:51:30,052  * Debugger is active!
+2025-11-17 01:51:30,390  * Debugger PIN: 897-874-751
+2025-11-17 01:51:30,829  * Debugger PIN: 128-804-194
+2025-11-17 01:52:21,768  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:52:22,147  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/modelos/banco.py', reloading
+2025-11-17 01:52:22,176  * Restarting with stat
+2025-11-17 01:52:26,879  * Debugger is active!
+2025-11-17 01:52:26,922  * Debugger is active!
+2025-11-17 01:52:27,481  * Debugger PIN: 128-804-194
+2025-11-17 01:52:27,486  * Debugger PIN: 897-874-751
+2025-11-17 01:52:45,421  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/app.py', reloading
+2025-11-17 01:52:45,806  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/app.py', reloading
+2025-11-17 01:52:47,000  * Restarting with stat
+2025-11-17 01:52:50,204  * Debugger is active!
+2025-11-17 01:52:50,366  * Debugger is active!
+2025-11-17 01:52:50,652  * Debugger PIN: 128-804-194
+2025-11-17 01:52:50,867  * Debugger PIN: 897-874-751
+2025-11-17 01:54:22,103  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/tests/test_auth.py', reloading
+2025-11-17 01:54:22,268  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/tests/test_auth.py', reloading
+2025-11-17 01:54:22,762  * Restarting with stat
+2025-11-17 01:54:25,493  * Debugger is active!
+2025-11-17 01:54:25,657  * Debugger is active!
+2025-11-17 01:54:26,265  * Debugger PIN: 897-874-751
+2025-11-17 01:54:26,522  * Debugger PIN: 128-804-194
+2025-11-17 01:57:13,981 127.0.0.1 - - [17/Nov/2025 01:57:13] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 01:57:13,982 127.0.0.1 - - [17/Nov/2025 01:57:13] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 01:57:14,988 127.0.0.1 - - [17/Nov/2025 01:57:14] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 01:57:15,233 127.0.0.1 - - [17/Nov/2025 01:57:15] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:57:18,725 127.0.0.1 - - [17/Nov/2025 01:57:18] "GET / HTTP/1.1" 200 -
+2025-11-17 01:57:18,774 127.0.0.1 - - [17/Nov/2025 01:57:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:57:18,820 127.0.0.1 - - [17/Nov/2025 01:57:18] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:57:20,227 127.0.0.1 - - [17/Nov/2025 01:57:20] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:57:21,294 127.0.0.1 - - [17/Nov/2025 01:57:21] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 01:57:21,473 127.0.0.1 - - [17/Nov/2025 01:57:21] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:57:35,628 Falha verificando scrypt: Non-hexadecimal digit found
+2025-11-17 01:57:35,629 Login CPF=70995130442 sucesso=False
+2025-11-17 01:57:35,640 127.0.0.1 - - [17/Nov/2025 01:57:35] "POST /login HTTP/1.1" 200 -
+2025-11-17 01:57:35,677 127.0.0.1 - - [17/Nov/2025 01:57:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:57:35,751 127.0.0.1 - - [17/Nov/2025 01:57:35] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:57:38,180 127.0.0.1 - - [17/Nov/2025 01:57:38] "GET /esqueci-senha HTTP/1.1" 200 -
+2025-11-17 01:57:38,223 127.0.0.1 - - [17/Nov/2025 01:57:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:57:38,271 127.0.0.1 - - [17/Nov/2025 01:57:38] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:57:46,932 Reset code emitido para CPF=70995130442
+2025-11-17 01:57:46,936 127.0.0.1 - - [17/Nov/2025 01:57:46] "[32mPOST /esqueci-senha HTTP/1.1[0m" 302 -
+2025-11-17 01:57:46,960 127.0.0.1 - - [17/Nov/2025 01:57:46] "GET /verificar-codigo HTTP/1.1" 200 -
+2025-11-17 01:57:46,993 127.0.0.1 - - [17/Nov/2025 01:57:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:57:47,065 127.0.0.1 - - [17/Nov/2025 01:57:47] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:57:53,913 127.0.0.1 - - [17/Nov/2025 01:57:53] "[32mPOST /verificar-codigo HTTP/1.1[0m" 302 -
+2025-11-17 01:57:53,927 127.0.0.1 - - [17/Nov/2025 01:57:53] "GET /verificar-codigo HTTP/1.1" 200 -
+2025-11-17 01:57:53,965 127.0.0.1 - - [17/Nov/2025 01:57:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:57:53,987 127.0.0.1 - - [17/Nov/2025 01:57:53] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:57:56,955 127.0.0.1 - - [17/Nov/2025 01:57:56] "GET /login HTTP/1.1" 200 -
+2025-11-17 01:57:56,985 127.0.0.1 - - [17/Nov/2025 01:57:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:57:57,044 127.0.0.1 - - [17/Nov/2025 01:57:57] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:58:13,155 Login CPF=98765432198 sucesso=True
+2025-11-17 01:58:13,156 127.0.0.1 - - [17/Nov/2025 01:58:13] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 01:58:13,173 127.0.0.1 - - [17/Nov/2025 01:58:13] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:58:13,201 127.0.0.1 - - [17/Nov/2025 01:58:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:58:13,258 127.0.0.1 - - [17/Nov/2025 01:58:13] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:58:19,216 127.0.0.1 - - [17/Nov/2025 01:58:19] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 01:58:19,255 127.0.0.1 - - [17/Nov/2025 01:58:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:58:19,324 127.0.0.1 - - [17/Nov/2025 01:58:19] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:58:21,426 127.0.0.1 - - [17/Nov/2025 01:58:21] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:58:21,464 127.0.0.1 - - [17/Nov/2025 01:58:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:58:21,522 127.0.0.1 - - [17/Nov/2025 01:58:21] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:58:22,832 127.0.0.1 - - [17/Nov/2025 01:58:22] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:58:22,863 127.0.0.1 - - [17/Nov/2025 01:58:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:58:22,935 127.0.0.1 - - [17/Nov/2025 01:58:22] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:58:24,216 127.0.0.1 - - [17/Nov/2025 01:58:24] "GET / HTTP/1.1" 200 -
+2025-11-17 01:58:24,249 127.0.0.1 - - [17/Nov/2025 01:58:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:58:24,296 127.0.0.1 - - [17/Nov/2025 01:58:24] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:58:28,548 127.0.0.1 - - [17/Nov/2025 01:58:28] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:58:28,587 127.0.0.1 - - [17/Nov/2025 01:58:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:58:28,653 127.0.0.1 - - [17/Nov/2025 01:58:28] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:58:35,438 127.0.0.1 - - [17/Nov/2025 01:58:35] "GET / HTTP/1.1" 200 -
+2025-11-17 01:58:35,484 127.0.0.1 - - [17/Nov/2025 01:58:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:58:35,537 127.0.0.1 - - [17/Nov/2025 01:58:35] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:58:38,114 127.0.0.1 - - [17/Nov/2025 01:58:38] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:58:38,140 127.0.0.1 - - [17/Nov/2025 01:58:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:58:38,198 127.0.0.1 - - [17/Nov/2025 01:58:38] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:58:38,746 127.0.0.1 - - [17/Nov/2025 01:58:38] "GET / HTTP/1.1" 200 -
+2025-11-17 01:58:38,793 127.0.0.1 - - [17/Nov/2025 01:58:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:58:38,820 127.0.0.1 - - [17/Nov/2025 01:58:38] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:58:39,591 127.0.0.1 - - [17/Nov/2025 01:58:39] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 01:58:39,628 127.0.0.1 - - [17/Nov/2025 01:58:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:58:39,667 127.0.0.1 - - [17/Nov/2025 01:58:39] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:58:40,353 127.0.0.1 - - [17/Nov/2025 01:58:40] "GET / HTTP/1.1" 200 -
+2025-11-17 01:58:40,399 127.0.0.1 - - [17/Nov/2025 01:58:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:58:40,486 127.0.0.1 - - [17/Nov/2025 01:58:40] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 01:58:41,041 127.0.0.1 - - [17/Nov/2025 01:58:41] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2025-11-17 01:58:41,062 127.0.0.1 - - [17/Nov/2025 01:58:41] "GET / HTTP/1.1" 200 -
+2025-11-17 01:58:41,093 127.0.0.1 - - [17/Nov/2025 01:58:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 01:58:41,120 127.0.0.1 - - [17/Nov/2025 01:58:41] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:02:14,198 127.0.0.1 - - [17/Nov/2025 02:02:14] "GET / HTTP/1.1" 200 -
+2025-11-17 02:02:14,292 127.0.0.1 - - [17/Nov/2025 02:02:14] "GET / HTTP/1.1" 200 -
+2025-11-17 02:02:16,027 127.0.0.1 - - [17/Nov/2025 02:02:16] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 02:02:16,261 127.0.0.1 - - [17/Nov/2025 02:02:16] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:02:20,876 127.0.0.1 - - [17/Nov/2025 02:02:20] "GET /login HTTP/1.1" 200 -
+2025-11-17 02:02:20,924 127.0.0.1 - - [17/Nov/2025 02:02:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:02:20,988 127.0.0.1 - - [17/Nov/2025 02:02:20] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:02:25,963 127.0.0.1 - - [17/Nov/2025 02:02:25] "GET /login HTTP/1.1" 200 -
+2025-11-17 02:02:26,002 127.0.0.1 - - [17/Nov/2025 02:02:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:02:26,051 127.0.0.1 - - [17/Nov/2025 02:02:26] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:02:26,553 127.0.0.1 - - [17/Nov/2025 02:02:26] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 02:02:26,585 127.0.0.1 - - [17/Nov/2025 02:02:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:02:26,612 127.0.0.1 - - [17/Nov/2025 02:02:26] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:02:30,192 127.0.0.1 - - [17/Nov/2025 02:02:30] "GET /login HTTP/1.1" 200 -
+2025-11-17 02:02:30,227 127.0.0.1 - - [17/Nov/2025 02:02:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:02:30,285 127.0.0.1 - - [17/Nov/2025 02:02:30] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:02:30,897 127.0.0.1 - - [17/Nov/2025 02:02:30] "GET / HTTP/1.1" 200 -
+2025-11-17 02:02:30,934 127.0.0.1 - - [17/Nov/2025 02:02:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:02:30,984 127.0.0.1 - - [17/Nov/2025 02:02:30] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:04:21,046  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/tests/test_widget.py', reloading
+2025-11-17 02:04:21,373  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/tests/test_widget.py', reloading
+2025-11-17 02:04:21,788  * Restarting with stat
+2025-11-17 02:04:23,514  * Debugger is active!
+2025-11-17 02:04:23,524  * Debugger is active!
+2025-11-17 02:04:23,900  * Debugger PIN: 897-874-751
+2025-11-17 02:04:23,936  * Debugger PIN: 128-804-194
+2025-11-17 02:05:02,249  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/tests/test_auth.py', reloading
+2025-11-17 02:05:02,853  * Detected change in '/Users/leonardonascimento/Downloads/sistema_bancario_corrigido/tests/test_auth.py', reloading
+2025-11-17 02:05:03,081  * Restarting with stat
+2025-11-17 02:05:03,757  * Debugger is active!
+2025-11-17 02:05:04,240  * Debugger is active!
+2025-11-17 02:05:04,371  * Debugger PIN: 897-874-751
+2025-11-17 02:05:04,588  * Debugger PIN: 128-804-194
+2025-11-17 02:05:51,407 127.0.0.1 - - [17/Nov/2025 02:05:51] "GET / HTTP/1.1" 200 -
+2025-11-17 02:05:51,409 127.0.0.1 - - [17/Nov/2025 02:05:51] "GET / HTTP/1.1" 200 -
+2025-11-17 02:05:53,684 127.0.0.1 - - [17/Nov/2025 02:05:53] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 02:05:53,961 127.0.0.1 - - [17/Nov/2025 02:05:53] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:06:28,548 127.0.0.1 - - [17/Nov/2025 02:06:28] "GET / HTTP/1.1" 200 -
+2025-11-17 02:06:28,718 127.0.0.1 - - [17/Nov/2025 02:06:28] "GET / HTTP/1.1" 200 -
+2025-11-17 02:06:30,170 127.0.0.1 - - [17/Nov/2025 02:06:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:06:30,331 127.0.0.1 - - [17/Nov/2025 02:06:30] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:06:42,750 127.0.0.1 - - [17/Nov/2025 02:06:42] "GET / HTTP/1.1" 200 -
+2025-11-17 02:06:42,806 127.0.0.1 - - [17/Nov/2025 02:06:42] "GET / HTTP/1.1" 200 -
+2025-11-17 02:06:43,657 127.0.0.1 - - [17/Nov/2025 02:06:43] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 02:06:43,914 127.0.0.1 - - [17/Nov/2025 02:06:43] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:07:00,400 127.0.0.1 - - [17/Nov/2025 02:07:00] "GET / HTTP/1.1" 200 -
+2025-11-17 02:07:00,411 127.0.0.1 - - [17/Nov/2025 02:07:00] "GET / HTTP/1.1" 200 -
+2025-11-17 02:07:01,416 127.0.0.1 - - [17/Nov/2025 02:07:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:07:01,742 127.0.0.1 - - [17/Nov/2025 02:07:01] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:07:05,749 127.0.0.1 - - [17/Nov/2025 02:07:05] "GET / HTTP/1.1" 200 -
+2025-11-17 02:07:06,719 127.0.0.1 - - [17/Nov/2025 02:07:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:07:07,042 127.0.0.1 - - [17/Nov/2025 02:07:07] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:07:09,301 127.0.0.1 - - [17/Nov/2025 02:07:09] "GET /login HTTP/1.1" 200 -
+2025-11-17 02:07:09,345 127.0.0.1 - - [17/Nov/2025 02:07:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:07:09,412 127.0.0.1 - - [17/Nov/2025 02:07:09] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:07:14,816 127.0.0.1 - - [17/Nov/2025 02:07:14] "GET /login HTTP/1.1" 200 -
+2025-11-17 02:07:14,834 127.0.0.1 - - [17/Nov/2025 02:07:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:07:14,902 127.0.0.1 - - [17/Nov/2025 02:07:14] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:07:15,280 127.0.0.1 - - [17/Nov/2025 02:07:15] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 02:07:15,301 127.0.0.1 - - [17/Nov/2025 02:07:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:07:15,351 127.0.0.1 - - [17/Nov/2025 02:07:15] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:07:18,252 127.0.0.1 - - [17/Nov/2025 02:07:18] "GET /login HTTP/1.1" 200 -
+2025-11-17 02:07:18,287 127.0.0.1 - - [17/Nov/2025 02:07:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:07:18,333 127.0.0.1 - - [17/Nov/2025 02:07:18] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:07:29,917 Login CPF=98765432198 sucesso=True
+2025-11-17 02:07:29,920 127.0.0.1 - - [17/Nov/2025 02:07:29] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 02:07:29,937 127.0.0.1 - - [17/Nov/2025 02:07:29] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:07:29,968 127.0.0.1 - - [17/Nov/2025 02:07:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:07:30,032 127.0.0.1 - - [17/Nov/2025 02:07:30] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:07:40,693 127.0.0.1 - - [17/Nov/2025 02:07:40] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 02:07:40,727 127.0.0.1 - - [17/Nov/2025 02:07:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:07:40,781 127.0.0.1 - - [17/Nov/2025 02:07:40] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:07:46,953 127.0.0.1 - - [17/Nov/2025 02:07:46] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:07:46,984 127.0.0.1 - - [17/Nov/2025 02:07:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:07:47,040 127.0.0.1 - - [17/Nov/2025 02:07:47] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:08:05,054 127.0.0.1 - - [17/Nov/2025 02:08:05] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:08:05,111 127.0.0.1 - - [17/Nov/2025 02:08:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:08:05,190 127.0.0.1 - - [17/Nov/2025 02:08:05] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:08:07,359 127.0.0.1 - - [17/Nov/2025 02:08:07] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:08:07,386 127.0.0.1 - - [17/Nov/2025 02:08:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:08:07,458 127.0.0.1 - - [17/Nov/2025 02:08:07] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:08:09,315 127.0.0.1 - - [17/Nov/2025 02:08:09] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 02:08:09,372 127.0.0.1 - - [17/Nov/2025 02:08:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:08:09,420 127.0.0.1 - - [17/Nov/2025 02:08:09] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:08:11,952 127.0.0.1 - - [17/Nov/2025 02:08:11] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:08:11,983 127.0.0.1 - - [17/Nov/2025 02:08:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:08:12,029 127.0.0.1 - - [17/Nov/2025 02:08:12] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:08:51,838 127.0.0.1 - - [17/Nov/2025 02:08:51] "[32mPOST /sacar HTTP/1.1[0m" 302 -
+2025-11-17 02:08:51,871 127.0.0.1 - - [17/Nov/2025 02:08:51] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:08:51,914 127.0.0.1 - - [17/Nov/2025 02:08:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:08:51,995 127.0.0.1 - - [17/Nov/2025 02:08:51] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:08:59,833 127.0.0.1 - - [17/Nov/2025 02:08:59] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 02:08:59,895 127.0.0.1 - - [17/Nov/2025 02:08:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:08:59,953 127.0.0.1 - - [17/Nov/2025 02:08:59] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:09:03,874 127.0.0.1 - - [17/Nov/2025 02:09:03] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:09:03,919 127.0.0.1 - - [17/Nov/2025 02:09:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:09:03,971 127.0.0.1 - - [17/Nov/2025 02:09:03] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:09:05,133 127.0.0.1 - - [17/Nov/2025 02:09:05] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:09:05,168 127.0.0.1 - - [17/Nov/2025 02:09:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:09:05,219 127.0.0.1 - - [17/Nov/2025 02:09:05] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:09:06,119 127.0.0.1 - - [17/Nov/2025 02:09:06] "GET / HTTP/1.1" 200 -
+2025-11-17 02:09:06,169 127.0.0.1 - - [17/Nov/2025 02:09:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:09:06,197 127.0.0.1 - - [17/Nov/2025 02:09:06] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:09:08,258 127.0.0.1 - - [17/Nov/2025 02:09:08] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2025-11-17 02:09:08,281 127.0.0.1 - - [17/Nov/2025 02:09:08] "GET / HTTP/1.1" 200 -
+2025-11-17 02:09:08,310 127.0.0.1 - - [17/Nov/2025 02:09:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:09:08,391 127.0.0.1 - - [17/Nov/2025 02:09:08] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:09:10,824 127.0.0.1 - - [17/Nov/2025 02:09:10] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 02:09:10,851 127.0.0.1 - - [17/Nov/2025 02:09:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:09:10,904 127.0.0.1 - - [17/Nov/2025 02:09:10] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:09:33,603 127.0.0.1 - - [17/Nov/2025 02:09:33] "[33mGET /api/check_cpf?cpf=12345678900 HTTP/1.1[0m" 404 -
+2025-11-17 02:09:43,673 Tentativa de cadastro com CPF duplicado: 12345678900
+2025-11-17 02:09:43,674 127.0.0.1 - - [17/Nov/2025 02:09:43] "POST /cadastro HTTP/1.1" 200 -
+2025-11-17 02:09:43,706 127.0.0.1 - - [17/Nov/2025 02:09:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:09:43,762 127.0.0.1 - - [17/Nov/2025 02:09:43] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:09:54,403 127.0.0.1 - - [17/Nov/2025 02:09:54] "[33mGET /api/check_cpf?cpf=12345678901 HTTP/1.1[0m" 404 -
+2025-11-17 02:10:09,003 127.0.0.1 - - [17/Nov/2025 02:10:09] "[33mGET /api/check_cpf?cpf=12345678901 HTTP/1.1[0m" 404 -
+2025-11-17 02:10:18,573 127.0.0.1 - - [17/Nov/2025 02:10:18] "[33mGET /api/check_cpf?cpf=12345678901 HTTP/1.1[0m" 404 -
+2025-11-17 02:10:29,096 127.0.0.1 - - [17/Nov/2025 02:10:29] "[32mPOST /cadastro HTTP/1.1[0m" 302 -
+2025-11-17 02:10:29,101 127.0.0.1 - - [17/Nov/2025 02:10:29] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:10:29,133 127.0.0.1 - - [17/Nov/2025 02:10:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:10:29,201 127.0.0.1 - - [17/Nov/2025 02:10:29] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:10:44,016 127.0.0.1 - - [17/Nov/2025 02:10:44] "[32mPOST /depositar HTTP/1.1[0m" 302 -
+2025-11-17 02:10:44,028 127.0.0.1 - - [17/Nov/2025 02:10:44] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:10:44,068 127.0.0.1 - - [17/Nov/2025 02:10:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:10:44,139 127.0.0.1 - - [17/Nov/2025 02:10:44] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:10:53,640 127.0.0.1 - - [17/Nov/2025 02:10:53] "POST /transferir HTTP/1.1" 200 -
+2025-11-17 02:10:53,674 127.0.0.1 - - [17/Nov/2025 02:10:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:10:53,729 127.0.0.1 - - [17/Nov/2025 02:10:53] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:11:03,336 127.0.0.1 - - [17/Nov/2025 02:11:03] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 02:11:03,380 127.0.0.1 - - [17/Nov/2025 02:11:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:11:03,439 127.0.0.1 - - [17/Nov/2025 02:11:03] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:11:06,810 127.0.0.1 - - [17/Nov/2025 02:11:06] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2025-11-17 02:11:06,828 127.0.0.1 - - [17/Nov/2025 02:11:06] "GET / HTTP/1.1" 200 -
+2025-11-17 02:11:06,884 127.0.0.1 - - [17/Nov/2025 02:11:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:11:06,917 127.0.0.1 - - [17/Nov/2025 02:11:06] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:11:08,554 127.0.0.1 - - [17/Nov/2025 02:11:08] "GET /login HTTP/1.1" 200 -
+2025-11-17 02:11:08,593 127.0.0.1 - - [17/Nov/2025 02:11:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:11:08,657 127.0.0.1 - - [17/Nov/2025 02:11:08] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:11:22,377 Login CPF=98765432198 sucesso=True
+2025-11-17 02:11:22,379 127.0.0.1 - - [17/Nov/2025 02:11:22] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 02:11:22,705 Login CPF=98765432198 sucesso=True
+2025-11-17 02:11:22,706 127.0.0.1 - - [17/Nov/2025 02:11:22] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 02:11:22,712 127.0.0.1 - - [17/Nov/2025 02:11:22] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:11:22,744 127.0.0.1 - - [17/Nov/2025 02:11:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:11:22,793 127.0.0.1 - - [17/Nov/2025 02:11:22] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:11:36,823 127.0.0.1 - - [17/Nov/2025 02:11:36] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 02:11:36,854 127.0.0.1 - - [17/Nov/2025 02:11:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:11:36,965 127.0.0.1 - - [17/Nov/2025 02:11:36] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:11:40,108 127.0.0.1 - - [17/Nov/2025 02:11:40] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:11:40,156 127.0.0.1 - - [17/Nov/2025 02:11:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:11:40,221 127.0.0.1 - - [17/Nov/2025 02:11:40] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:11:47,489 127.0.0.1 - - [17/Nov/2025 02:11:47] "POST /transferir HTTP/1.1" 200 -
+2025-11-17 02:11:47,545 127.0.0.1 - - [17/Nov/2025 02:11:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:11:47,622 127.0.0.1 - - [17/Nov/2025 02:11:47] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:11:52,923 127.0.0.1 - - [17/Nov/2025 02:11:52] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2025-11-17 02:11:52,935 127.0.0.1 - - [17/Nov/2025 02:11:52] "GET / HTTP/1.1" 200 -
+2025-11-17 02:11:52,972 127.0.0.1 - - [17/Nov/2025 02:11:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:11:53,025 127.0.0.1 - - [17/Nov/2025 02:11:53] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:11:54,187 127.0.0.1 - - [17/Nov/2025 02:11:54] "GET /login HTTP/1.1" 200 -
+2025-11-17 02:11:54,215 127.0.0.1 - - [17/Nov/2025 02:11:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:11:54,286 127.0.0.1 - - [17/Nov/2025 02:11:54] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:12:01,605 Login CPF=12345678901 sucesso=True
+2025-11-17 02:12:01,606 127.0.0.1 - - [17/Nov/2025 02:12:01] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 02:12:01,612 127.0.0.1 - - [17/Nov/2025 02:12:01] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:12:01,646 127.0.0.1 - - [17/Nov/2025 02:12:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:12:01,710 127.0.0.1 - - [17/Nov/2025 02:12:01] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:12:09,699 127.0.0.1 - - [17/Nov/2025 02:12:09] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 02:12:09,745 127.0.0.1 - - [17/Nov/2025 02:12:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:12:09,803 127.0.0.1 - - [17/Nov/2025 02:12:09] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:12:19,707 127.0.0.1 - - [17/Nov/2025 02:12:19] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:12:19,747 127.0.0.1 - - [17/Nov/2025 02:12:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:12:19,818 127.0.0.1 - - [17/Nov/2025 02:12:19] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:12:23,265 127.0.0.1 - - [17/Nov/2025 02:12:23] "GET / HTTP/1.1" 200 -
+2025-11-17 02:12:23,304 127.0.0.1 - - [17/Nov/2025 02:12:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:12:23,353 127.0.0.1 - - [17/Nov/2025 02:12:23] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:12:24,039 127.0.0.1 - - [17/Nov/2025 02:12:24] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2025-11-17 02:12:24,053 127.0.0.1 - - [17/Nov/2025 02:12:24] "GET / HTTP/1.1" 200 -
+2025-11-17 02:12:24,096 127.0.0.1 - - [17/Nov/2025 02:12:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:12:24,146 127.0.0.1 - - [17/Nov/2025 02:12:24] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:12:27,391 127.0.0.1 - - [17/Nov/2025 02:12:27] "GET / HTTP/1.1" 200 -
+2025-11-17 02:12:27,412 127.0.0.1 - - [17/Nov/2025 02:12:27] "GET / HTTP/1.1" 200 -
+2025-11-17 02:14:24,828 127.0.0.1 - - [17/Nov/2025 02:14:24] "GET / HTTP/1.1" 200 -
+2025-11-17 02:14:24,837 127.0.0.1 - - [17/Nov/2025 02:14:24] "GET / HTTP/1.1" 200 -
+2025-11-17 02:14:25,867 127.0.0.1 - - [17/Nov/2025 02:14:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:14:26,141 127.0.0.1 - - [17/Nov/2025 02:14:26] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:14:28,049 127.0.0.1 - - [17/Nov/2025 02:14:28] "GET /login HTTP/1.1" 200 -
+2025-11-17 02:14:28,094 127.0.0.1 - - [17/Nov/2025 02:14:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:14:28,161 127.0.0.1 - - [17/Nov/2025 02:14:28] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:14:36,236 Login CPF=12345678901 sucesso=True
+2025-11-17 02:14:36,238 127.0.0.1 - - [17/Nov/2025 02:14:36] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 02:14:36,244 127.0.0.1 - - [17/Nov/2025 02:14:36] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:14:36,274 127.0.0.1 - - [17/Nov/2025 02:14:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:14:36,333 127.0.0.1 - - [17/Nov/2025 02:14:36] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:14:51,529 127.0.0.1 - - [17/Nov/2025 02:14:51] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:14:51,563 127.0.0.1 - - [17/Nov/2025 02:14:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:14:51,622 127.0.0.1 - - [17/Nov/2025 02:14:51] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:15:27,939 127.0.0.1 - - [17/Nov/2025 02:15:27] "GET / HTTP/1.1" 200 -
+2025-11-17 02:15:27,947 127.0.0.1 - - [17/Nov/2025 02:15:27] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:15:29,109 127.0.0.1 - - [17/Nov/2025 02:15:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:15:29,183 127.0.0.1 - - [17/Nov/2025 02:15:29] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:15:31,550 127.0.0.1 - - [17/Nov/2025 02:15:31] "GET /login HTTP/1.1" 200 -
+2025-11-17 02:15:31,587 127.0.0.1 - - [17/Nov/2025 02:15:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:15:31,663 127.0.0.1 - - [17/Nov/2025 02:15:31] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:15:39,148 Login CPF=12345678901 sucesso=True
+2025-11-17 02:15:39,150 127.0.0.1 - - [17/Nov/2025 02:15:39] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 02:15:39,156 127.0.0.1 - - [17/Nov/2025 02:15:39] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:15:39,184 127.0.0.1 - - [17/Nov/2025 02:15:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:15:39,243 127.0.0.1 - - [17/Nov/2025 02:15:39] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:17:03,418 127.0.0.1 - - [17/Nov/2025 02:17:03] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:17:03,419 127.0.0.1 - - [17/Nov/2025 02:17:03] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:17:04,495 127.0.0.1 - - [17/Nov/2025 02:17:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:17:04,686 127.0.0.1 - - [17/Nov/2025 02:17:04] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:17:26,292 127.0.0.1 - - [17/Nov/2025 02:17:26] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:17:26,329 127.0.0.1 - - [17/Nov/2025 02:17:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:17:26,386 127.0.0.1 - - [17/Nov/2025 02:17:26] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:17:27,990 127.0.0.1 - - [17/Nov/2025 02:17:27] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:17:28,033 127.0.0.1 - - [17/Nov/2025 02:17:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:17:28,075 127.0.0.1 - - [17/Nov/2025 02:17:28] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:17:30,787 127.0.0.1 - - [17/Nov/2025 02:17:30] "GET / HTTP/1.1" 200 -
+2025-11-17 02:17:30,862 127.0.0.1 - - [17/Nov/2025 02:17:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:17:30,963 127.0.0.1 - - [17/Nov/2025 02:17:30] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:17:32,727 127.0.0.1 - - [17/Nov/2025 02:17:32] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:17:32,842 127.0.0.1 - - [17/Nov/2025 02:17:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:17:32,906 127.0.0.1 - - [17/Nov/2025 02:17:32] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:17:33,625 127.0.0.1 - - [17/Nov/2025 02:17:33] "GET / HTTP/1.1" 200 -
+2025-11-17 02:17:33,666 127.0.0.1 - - [17/Nov/2025 02:17:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:17:33,720 127.0.0.1 - - [17/Nov/2025 02:17:33] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:17:34,498 127.0.0.1 - - [17/Nov/2025 02:17:34] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:17:34,529 127.0.0.1 - - [17/Nov/2025 02:17:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:17:34,555 127.0.0.1 - - [17/Nov/2025 02:17:34] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:17:35,559 127.0.0.1 - - [17/Nov/2025 02:17:35] "GET / HTTP/1.1" 200 -
+2025-11-17 02:17:35,603 127.0.0.1 - - [17/Nov/2025 02:17:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:17:35,641 127.0.0.1 - - [17/Nov/2025 02:17:35] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:17:36,229 127.0.0.1 - - [17/Nov/2025 02:17:36] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:17:36,264 127.0.0.1 - - [17/Nov/2025 02:17:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:17:36,318 127.0.0.1 - - [17/Nov/2025 02:17:36] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:17:52,482 127.0.0.1 - - [17/Nov/2025 02:17:52] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 02:17:52,523 127.0.0.1 - - [17/Nov/2025 02:17:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:17:52,612 127.0.0.1 - - [17/Nov/2025 02:17:52] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:18:02,921 127.0.0.1 - - [17/Nov/2025 02:18:02] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 02:18:02,959 127.0.0.1 - - [17/Nov/2025 02:18:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:18:03,046 127.0.0.1 - - [17/Nov/2025 02:18:03] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 02:18:04,078 127.0.0.1 - - [17/Nov/2025 02:18:04] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2025-11-17 02:18:04,098 127.0.0.1 - - [17/Nov/2025 02:18:04] "GET / HTTP/1.1" 200 -
+2025-11-17 02:18:04,138 127.0.0.1 - - [17/Nov/2025 02:18:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 02:18:04,189 127.0.0.1 - - [17/Nov/2025 02:18:04] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-17 11:17:53,248 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.206:5000
+2025-11-17 11:17:53,248 [33mPress CTRL+C to quit[0m
+2025-11-17 11:17:53,250  * Restarting with stat
+2025-11-17 11:17:54,037  * Debugger is active!
+2025-11-17 11:17:54,341  * Debugger PIN: 897-874-751
+2025-11-17 11:19:03,435 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.206:5000
+2025-11-17 11:19:03,436 [33mPress CTRL+C to quit[0m
+2025-11-17 11:19:03,437  * Restarting with stat
+2025-11-17 11:19:04,156  * Debugger is active!
+2025-11-17 11:19:04,363  * Debugger PIN: 897-874-751
+2025-11-17 11:20:22,862 192.168.3.206 - - [17/Nov/2025 11:20:22] "[32mGET /dashboard HTTP/1.1[0m" 302 -
+2025-11-17 11:20:22,899 192.168.3.206 - - [17/Nov/2025 11:20:22] "GET /login HTTP/1.1" 200 -
+2025-11-17 11:20:23,995 192.168.3.206 - - [17/Nov/2025 11:20:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-17 11:20:26,483 192.168.3.206 - - [17/Nov/2025 11:20:26] "GET /login HTTP/1.1" 200 -
+2025-11-17 11:20:26,565 192.168.3.206 - - [17/Nov/2025 11:20:26] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 11:20:38,638 192.168.3.206 - - [17/Nov/2025 11:20:38] "GET /login HTTP/1.1" 200 -
+2025-11-17 11:20:38,677 192.168.3.206 - - [17/Nov/2025 11:20:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:21:07,911 Login CPF=98765432198 sucesso=False
+2025-11-17 11:21:07,912 192.168.3.206 - - [17/Nov/2025 11:21:07] "POST /login HTTP/1.1" 200 -
+2025-11-17 11:21:07,943 192.168.3.206 - - [17/Nov/2025 11:21:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:21:18,835 Login CPF=70995130442 sucesso=False
+2025-11-17 11:21:18,837 192.168.3.206 - - [17/Nov/2025 11:21:18] "POST /login HTTP/1.1" 200 -
+2025-11-17 11:21:18,873 192.168.3.206 - - [17/Nov/2025 11:21:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:21:21,441 192.168.3.206 - - [17/Nov/2025 11:21:21] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 11:21:21,503 192.168.3.206 - - [17/Nov/2025 11:21:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:21:22,519 192.168.3.206 - - [17/Nov/2025 11:21:22] "GET /login HTTP/1.1" 200 -
+2025-11-17 11:21:22,618 192.168.3.206 - - [17/Nov/2025 11:21:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:21:30,610 Falha verificando scrypt: Non-hexadecimal digit found
+2025-11-17 11:21:30,610 Login CPF=12345678900 sucesso=False
+2025-11-17 11:21:30,611 192.168.3.206 - - [17/Nov/2025 11:21:30] "POST /login HTTP/1.1" 200 -
+2025-11-17 11:21:30,649 192.168.3.206 - - [17/Nov/2025 11:21:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:21:33,162 192.168.3.206 - - [17/Nov/2025 11:21:33] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 11:21:33,204 192.168.3.206 - - [17/Nov/2025 11:21:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:21:51,288 192.168.3.206 - - [17/Nov/2025 11:21:51] "[33mGET /api/check_cpf?cpf=12345678900 HTTP/1.1[0m" 404 -
+2025-11-17 11:22:03,719 Tentativa de cadastro com CPF duplicado: 12345678900
+2025-11-17 11:22:03,720 192.168.3.206 - - [17/Nov/2025 11:22:03] "POST /cadastro HTTP/1.1" 200 -
+2025-11-17 11:22:03,756 192.168.3.206 - - [17/Nov/2025 11:22:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:22:22,128 192.168.3.206 - - [17/Nov/2025 11:22:22] "[33mGET /api/check_cpf?cpf=12345678901 HTTP/1.1[0m" 404 -
+2025-11-17 11:22:31,372 192.168.3.206 - - [17/Nov/2025 11:22:31] "POST /cadastro HTTP/1.1" 200 -
+2025-11-17 11:22:31,453 192.168.3.206 - - [17/Nov/2025 11:22:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:22:48,083 Tentativa de cadastro com CPF duplicado: 12345678901
+2025-11-17 11:22:48,085 192.168.3.206 - - [17/Nov/2025 11:22:48] "POST /cadastro HTTP/1.1" 200 -
+2025-11-17 11:22:48,124 192.168.3.206 - - [17/Nov/2025 11:22:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:22:56,009 192.168.3.206 - - [17/Nov/2025 11:22:56] "[33mGET /api/check_cpf?cpf=12345678902 HTTP/1.1[0m" 404 -
+2025-11-17 11:23:05,974 192.168.3.206 - - [17/Nov/2025 11:23:05] "[33mGET /api/check_cpf?cpf=12345678902 HTTP/1.1[0m" 404 -
+2025-11-17 11:23:10,175 192.168.3.206 - - [17/Nov/2025 11:23:10] "[32mPOST /cadastro HTTP/1.1[0m" 302 -
+2025-11-17 11:23:10,190 192.168.3.206 - - [17/Nov/2025 11:23:10] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:23:10,262 192.168.3.206 - - [17/Nov/2025 11:23:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:25:10,040 192.168.3.206 - - [17/Nov/2025 11:25:10] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:25:10,090 192.168.3.206 - - [17/Nov/2025 11:25:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:25:11,661 192.168.3.206 - - [17/Nov/2025 11:25:11] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 11:25:11,820 192.168.3.206 - - [17/Nov/2025 11:25:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:25:13,581 192.168.3.206 - - [17/Nov/2025 11:25:13] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:25:13,661 192.168.3.206 - - [17/Nov/2025 11:25:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:25:19,489 192.168.3.206 - - [17/Nov/2025 11:25:19] "[32mPOST /depositar HTTP/1.1[0m" 302 -
+2025-11-17 11:25:19,521 192.168.3.206 - - [17/Nov/2025 11:25:19] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:25:19,597 192.168.3.206 - - [17/Nov/2025 11:25:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:25:24,442 192.168.3.206 - - [17/Nov/2025 11:25:24] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2025-11-17 11:25:24,477 192.168.3.206 - - [17/Nov/2025 11:25:24] "GET / HTTP/1.1" 200 -
+2025-11-17 11:25:24,566 192.168.3.206 - - [17/Nov/2025 11:25:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:25:25,988 192.168.3.206 - - [17/Nov/2025 11:25:25] "GET /login HTTP/1.1" 200 -
+2025-11-17 11:25:26,097 192.168.3.206 - - [17/Nov/2025 11:25:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:25:33,150 Login CPF=70995130442 sucesso=False
+2025-11-17 11:25:33,152 192.168.3.206 - - [17/Nov/2025 11:25:33] "POST /login HTTP/1.1" 200 -
+2025-11-17 11:25:33,186 192.168.3.206 - - [17/Nov/2025 11:25:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:25:35,728 192.168.3.206 - - [17/Nov/2025 11:25:35] "GET /esqueci-senha HTTP/1.1" 200 -
+2025-11-17 11:25:35,774 192.168.3.206 - - [17/Nov/2025 11:25:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:25:39,750 Reset code emitido para CPF=70995130442
+2025-11-17 11:25:39,751 192.168.3.206 - - [17/Nov/2025 11:25:39] "[32mPOST /esqueci-senha HTTP/1.1[0m" 302 -
+2025-11-17 11:25:39,760 192.168.3.206 - - [17/Nov/2025 11:25:39] "GET /verificar-codigo HTTP/1.1" 200 -
+2025-11-17 11:25:39,880 192.168.3.206 - - [17/Nov/2025 11:25:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:26:12,546 192.168.3.206 - - [17/Nov/2025 11:26:12] "[32mPOST /verificar-codigo HTTP/1.1[0m" 302 -
+2025-11-17 11:26:12,556 192.168.3.206 - - [17/Nov/2025 11:26:12] "GET /verificar-codigo HTTP/1.1" 200 -
+2025-11-17 11:26:12,601 192.168.3.206 - - [17/Nov/2025 11:26:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:27:20,938 192.168.3.206 - - [17/Nov/2025 11:27:20] "GET /login HTTP/1.1" 200 -
+2025-11-17 11:27:21,022 192.168.3.206 - - [17/Nov/2025 11:27:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:27:22,934 192.168.3.206 - - [17/Nov/2025 11:27:22] "GET /esqueci-senha HTTP/1.1" 200 -
+2025-11-17 11:27:23,069 192.168.3.206 - - [17/Nov/2025 11:27:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:27:27,222 Reset code emitido para CPF=70995130442
+2025-11-17 11:27:27,223 192.168.3.206 - - [17/Nov/2025 11:27:27] "[32mPOST /esqueci-senha HTTP/1.1[0m" 302 -
+2025-11-17 11:27:27,228 192.168.3.206 - - [17/Nov/2025 11:27:27] "GET /verificar-codigo HTTP/1.1" 200 -
+2025-11-17 11:27:27,305 192.168.3.206 - - [17/Nov/2025 11:27:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:28:57,762 192.168.3.206 - - [17/Nov/2025 11:28:57] "GET /esqueci-senha HTTP/1.1" 200 -
+2025-11-17 11:29:02,448 Reset code emitido para CPF=70995130442
+2025-11-17 11:29:02,449 192.168.3.206 - - [17/Nov/2025 11:29:02] "[32mPOST /esqueci-senha HTTP/1.1[0m" 302 -
+2025-11-17 11:29:02,455 192.168.3.206 - - [17/Nov/2025 11:29:02] "GET /verificar-codigo HTTP/1.1" 200 -
+2025-11-17 11:29:02,550 192.168.3.206 - - [17/Nov/2025 11:29:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:29:51,348 192.168.3.206 - - [17/Nov/2025 11:29:51] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 11:29:51,444 192.168.3.206 - - [17/Nov/2025 11:29:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:30:15,556 192.168.3.206 - - [17/Nov/2025 11:30:15] "[33mGET /api/check_cpf?cpf=98765432100 HTTP/1.1[0m" 404 -
+2025-11-17 11:30:21,736 192.168.3.206 - - [17/Nov/2025 11:30:21] "[32mPOST /cadastro HTTP/1.1[0m" 302 -
+2025-11-17 11:30:21,742 192.168.3.206 - - [17/Nov/2025 11:30:21] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:30:22,024 192.168.3.206 - - [17/Nov/2025 11:30:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:30:30,571 192.168.3.206 - - [17/Nov/2025 11:30:30] "[32mPOST /depositar HTTP/1.1[0m" 302 -
+2025-11-17 11:30:30,603 192.168.3.206 - - [17/Nov/2025 11:30:30] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:30:30,668 192.168.3.206 - - [17/Nov/2025 11:30:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:30:39,450 192.168.3.206 - - [17/Nov/2025 11:30:39] "POST /transferir HTTP/1.1" 200 -
+2025-11-17 11:30:39,532 192.168.3.206 - - [17/Nov/2025 11:30:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:30:54,350 192.168.3.206 - - [17/Nov/2025 11:30:54] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 11:30:54,395 192.168.3.206 - - [17/Nov/2025 11:30:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:30:55,853 192.168.3.206 - - [17/Nov/2025 11:30:55] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:30:55,936 192.168.3.206 - - [17/Nov/2025 11:30:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:31:02,747 192.168.3.206 - - [17/Nov/2025 11:31:02] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2025-11-17 11:31:02,825 192.168.3.206 - - [17/Nov/2025 11:31:02] "GET / HTTP/1.1" 200 -
+2025-11-17 11:31:02,936 192.168.3.206 - - [17/Nov/2025 11:31:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:31:04,608 192.168.3.206 - - [17/Nov/2025 11:31:04] "GET /login HTTP/1.1" 200 -
+2025-11-17 11:31:04,698 192.168.3.206 - - [17/Nov/2025 11:31:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:31:46,150 Login CPF=12345678902 sucesso=True
+2025-11-17 11:31:46,152 192.168.3.206 - - [17/Nov/2025 11:31:46] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 11:31:46,157 192.168.3.206 - - [17/Nov/2025 11:31:46] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:31:46,239 192.168.3.206 - - [17/Nov/2025 11:31:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:31:54,840 192.168.3.206 - - [17/Nov/2025 11:31:54] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 11:31:54,941 192.168.3.206 - - [17/Nov/2025 11:31:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:31:57,275 192.168.3.206 - - [17/Nov/2025 11:31:57] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:31:57,354 192.168.3.206 - - [17/Nov/2025 11:31:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:32:09,269 192.168.3.206 - - [17/Nov/2025 11:32:09] "POST /transferir HTTP/1.1" 200 -
+2025-11-17 11:32:09,365 192.168.3.206 - - [17/Nov/2025 11:32:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:32:14,401 192.168.3.206 - - [17/Nov/2025 11:32:14] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:32:14,491 192.168.3.206 - - [17/Nov/2025 11:32:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:32:17,770 192.168.3.206 - - [17/Nov/2025 11:32:17] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2025-11-17 11:32:17,801 192.168.3.206 - - [17/Nov/2025 11:32:17] "GET / HTTP/1.1" 200 -
+2025-11-17 11:32:17,880 192.168.3.206 - - [17/Nov/2025 11:32:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:32:19,174 192.168.3.206 - - [17/Nov/2025 11:32:19] "GET /login HTTP/1.1" 200 -
+2025-11-17 11:32:19,284 192.168.3.206 - - [17/Nov/2025 11:32:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:32:52,824 Login CPF=98765432100 sucesso=True
+2025-11-17 11:32:52,825 192.168.3.206 - - [17/Nov/2025 11:32:52] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-17 11:32:52,831 192.168.3.206 - - [17/Nov/2025 11:32:52] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:32:52,921 192.168.3.206 - - [17/Nov/2025 11:32:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:33:11,076 192.168.3.206 - - [17/Nov/2025 11:33:11] "GET /extrato HTTP/1.1" 200 -
+2025-11-17 11:33:11,169 192.168.3.206 - - [17/Nov/2025 11:33:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:33:22,683 192.168.3.206 - - [17/Nov/2025 11:33:22] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:33:22,838 192.168.3.206 - - [17/Nov/2025 11:33:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:33:38,881 192.168.3.206 - - [17/Nov/2025 11:33:38] "GET / HTTP/1.1" 200 -
+2025-11-17 11:33:38,987 192.168.3.206 - - [17/Nov/2025 11:33:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 11:33:42,365 192.168.3.206 - - [17/Nov/2025 11:33:42] "GET /dashboard HTTP/1.1" 200 -
+2025-11-17 11:33:42,440 192.168.3.206 - - [17/Nov/2025 11:33:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:11:44,902 192.168.3.206 - - [17/Nov/2025 12:11:44] "[32mGET /dashboard HTTP/1.1[0m" 302 -
+2025-11-17 12:11:44,915 192.168.3.206 - - [17/Nov/2025 12:11:44] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:11:45,581 192.168.3.206 - - [17/Nov/2025 12:11:45] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-17 12:11:47,300 192.168.3.206 - - [17/Nov/2025 12:11:47] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:11:47,374 192.168.3.206 - - [17/Nov/2025 12:11:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:11:48,340 192.168.3.206 - - [17/Nov/2025 12:11:48] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:11:48,371 192.168.3.206 - - [17/Nov/2025 12:11:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:11:49,124 192.168.3.206 - - [17/Nov/2025 12:11:49] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:11:49,222 192.168.3.206 - - [17/Nov/2025 12:11:49] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:11:55,482 192.168.3.206 - - [17/Nov/2025 12:11:55] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:11:55,514 192.168.3.206 - - [17/Nov/2025 12:11:55] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 12:11:59,656 192.168.3.206 - - [17/Nov/2025 12:11:59] "GET / HTTP/1.1" 200 -
+2025-11-17 12:11:59,751 192.168.3.206 - - [17/Nov/2025 12:11:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:12:02,318 192.168.3.206 - - [17/Nov/2025 12:12:02] "GET / HTTP/1.1" 200 -
+2025-11-17 12:12:02,354 192.168.3.206 - - [17/Nov/2025 12:12:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:12:21,792 192.168.3.206 - - [17/Nov/2025 12:12:21] "GET / HTTP/1.1" 200 -
+2025-11-17 12:12:21,835 192.168.3.206 - - [17/Nov/2025 12:12:21] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 12:12:35,928 192.168.3.206 - - [17/Nov/2025 12:12:35] "GET / HTTP/1.1" 200 -
+2025-11-17 12:12:35,973 192.168.3.206 - - [17/Nov/2025 12:12:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:14:57,633 192.168.3.206 - - [17/Nov/2025 12:14:57] "GET / HTTP/1.1" 200 -
+2025-11-17 12:14:57,681 192.168.3.206 - - [17/Nov/2025 12:14:57] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 12:15:47,201 192.168.3.206 - - [17/Nov/2025 12:15:47] "GET / HTTP/1.1" 200 -
+2025-11-17 12:15:47,235 192.168.3.206 - - [17/Nov/2025 12:15:47] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 12:15:49,573 192.168.3.206 - - [17/Nov/2025 12:15:49] "GET / HTTP/1.1" 200 -
+2025-11-17 12:15:49,643 192.168.3.206 - - [17/Nov/2025 12:15:49] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:16:00,427 192.168.3.206 - - [17/Nov/2025 12:16:00] "GET / HTTP/1.1" 200 -
+2025-11-17 12:16:00,456 192.168.3.206 - - [17/Nov/2025 12:16:00] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 12:16:01,939 192.168.3.206 - - [17/Nov/2025 12:16:01] "GET / HTTP/1.1" 200 -
+2025-11-17 12:16:01,975 192.168.3.206 - - [17/Nov/2025 12:16:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:16:38,640 192.168.3.206 - - [17/Nov/2025 12:16:38] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 12:16:38,717 192.168.3.206 - - [17/Nov/2025 12:16:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:16:41,668 192.168.3.206 - - [17/Nov/2025 12:16:41] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:16:41,755 192.168.3.206 - - [17/Nov/2025 12:16:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:16:42,955 192.168.3.206 - - [17/Nov/2025 12:16:42] "GET / HTTP/1.1" 200 -
+2025-11-17 12:16:43,015 192.168.3.206 - - [17/Nov/2025 12:16:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:23:15,433 192.168.3.206 - - [17/Nov/2025 12:23:15] "GET / HTTP/1.1" 200 -
+2025-11-17 12:23:15,468 192.168.3.206 - - [17/Nov/2025 12:23:15] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 12:23:39,064 192.168.3.206 - - [17/Nov/2025 12:23:39] "GET / HTTP/1.1" 200 -
+2025-11-17 12:23:39,098 192.168.3.206 - - [17/Nov/2025 12:23:39] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 12:23:40,543 192.168.3.206 - - [17/Nov/2025 12:23:40] "GET / HTTP/1.1" 200 -
+2025-11-17 12:23:40,649 192.168.3.206 - - [17/Nov/2025 12:23:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:23:41,083 192.168.3.206 - - [17/Nov/2025 12:23:41] "GET / HTTP/1.1" 200 -
+2025-11-17 12:23:41,104 192.168.3.206 - - [17/Nov/2025 12:23:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:23:55,441 192.168.3.206 - - [17/Nov/2025 12:23:55] "GET / HTTP/1.1" 200 -
+2025-11-17 12:23:55,471 192.168.3.206 - - [17/Nov/2025 12:23:55] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 12:24:30,661 192.168.3.206 - - [17/Nov/2025 12:24:30] "GET / HTTP/1.1" 200 -
+2025-11-17 12:24:30,701 192.168.3.206 - - [17/Nov/2025 12:24:30] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 12:24:38,781 192.168.3.206 - - [17/Nov/2025 12:24:38] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:24:38,848 192.168.3.206 - - [17/Nov/2025 12:24:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:24:40,109 192.168.3.206 - - [17/Nov/2025 12:24:40] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 12:24:40,194 192.168.3.206 - - [17/Nov/2025 12:24:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:24:47,745 192.168.3.206 - - [17/Nov/2025 12:24:47] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:24:47,846 192.168.3.206 - - [17/Nov/2025 12:24:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:24:50,737 192.168.3.206 - - [17/Nov/2025 12:24:50] "GET / HTTP/1.1" 200 -
+2025-11-17 12:24:50,849 192.168.3.206 - - [17/Nov/2025 12:24:50] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:25:29,041 192.168.3.206 - - [17/Nov/2025 12:25:29] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:25:29,157 192.168.3.206 - - [17/Nov/2025 12:25:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:26:18,662 192.168.3.206 - - [17/Nov/2025 12:26:18] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:26:18,700 192.168.3.206 - - [17/Nov/2025 12:26:18] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 12:26:20,138 192.168.3.206 - - [17/Nov/2025 12:26:20] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:26:20,170 192.168.3.206 - - [17/Nov/2025 12:26:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:26:20,577 192.168.3.206 - - [17/Nov/2025 12:26:20] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:26:20,607 192.168.3.206 - - [17/Nov/2025 12:26:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:26:21,046 192.168.3.206 - - [17/Nov/2025 12:26:21] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:26:21,079 192.168.3.206 - - [17/Nov/2025 12:26:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:26:28,177 192.168.3.206 - - [17/Nov/2025 12:26:28] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:26:28,219 192.168.3.206 - - [17/Nov/2025 12:26:28] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-17 12:27:56,201 192.168.3.206 - - [17/Nov/2025 12:27:56] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:27:56,250 192.168.3.206 - - [17/Nov/2025 12:27:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:27:57,229 192.168.3.206 - - [17/Nov/2025 12:27:57] "GET / HTTP/1.1" 200 -
+2025-11-17 12:27:57,369 192.168.3.206 - - [17/Nov/2025 12:27:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:27:58,135 192.168.3.206 - - [17/Nov/2025 12:27:58] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 12:27:58,192 192.168.3.206 - - [17/Nov/2025 12:27:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:27:58,782 192.168.3.206 - - [17/Nov/2025 12:27:58] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:27:58,862 192.168.3.206 - - [17/Nov/2025 12:27:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:27:59,802 192.168.3.206 - - [17/Nov/2025 12:27:59] "GET / HTTP/1.1" 200 -
+2025-11-17 12:27:59,870 192.168.3.206 - - [17/Nov/2025 12:27:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:28:00,806 192.168.3.206 - - [17/Nov/2025 12:28:00] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:28:01,024 192.168.3.206 - - [17/Nov/2025 12:28:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:28:01,523 192.168.3.206 - - [17/Nov/2025 12:28:01] "GET / HTTP/1.1" 200 -
+2025-11-17 12:28:01,618 192.168.3.206 - - [17/Nov/2025 12:28:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:28:02,727 192.168.3.206 - - [17/Nov/2025 12:28:02] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:28:02,777 192.168.3.206 - - [17/Nov/2025 12:28:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:28:03,342 192.168.3.206 - - [17/Nov/2025 12:28:03] "GET /cadastro HTTP/1.1" 200 -
+2025-11-17 12:28:03,391 192.168.3.206 - - [17/Nov/2025 12:28:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:28:04,231 192.168.3.206 - - [17/Nov/2025 12:28:04] "GET / HTTP/1.1" 200 -
+2025-11-17 12:28:04,323 192.168.3.206 - - [17/Nov/2025 12:28:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:28:21,773 192.168.3.206 - - [17/Nov/2025 12:28:21] "GET /login HTTP/1.1" 200 -
+2025-11-17 12:28:21,860 192.168.3.206 - - [17/Nov/2025 12:28:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-17 12:28:23,617 192.168.3.206 - - [17/Nov/2025 12:28:23] "GET / HTTP/1.1" 200 -
+2025-11-17 12:28:23,694 192.168.3.206 - - [17/Nov/2025 12:28:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

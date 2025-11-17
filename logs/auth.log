@@ -1,0 +1,32 @@
+Login CPF=70995130442 sucesso=False
+Login CPF=70995130442 sucesso=False
+Falha verificando scrypt: Non-hexadecimal digit found
+Login CPF=70995130442 sucesso=False
+Falha verificando scrypt: Non-hexadecimal digit found
+Login CPF=70995130442 sucesso=False
+Login CPF=70995130442 sucesso=False
+Login CPF=98765432198 sucesso=True
+Login CPF=98765432198 sucesso=True
+Falha verificando scrypt: Non-hexadecimal digit found
+Login CPF=70995130442 sucesso=False
+Falha verificando scrypt: Non-hexadecimal digit found
+Login CPF=12345678900 sucesso=False
+Login CPF=70995130442 sucesso=False
+Reset code emitido para CPF=70995130442
+Login CPF=98765432198 sucesso=True
+Login CPF=98765432198 sucesso=True
+Login CPF=98765432198 sucesso=True
+Login CPF=98765432198 sucesso=True
+Login CPF=12345678901 sucesso=True
+Login CPF=12345678901 sucesso=True
+Login CPF=12345678901 sucesso=True
+Login CPF=98765432198 sucesso=False
+Login CPF=70995130442 sucesso=False
+Falha verificando scrypt: Non-hexadecimal digit found
+Login CPF=12345678900 sucesso=False
+Login CPF=70995130442 sucesso=False
+Reset code emitido para CPF=70995130442
+Reset code emitido para CPF=70995130442
+Reset code emitido para CPF=70995130442
+Login CPF=12345678902 sucesso=True
+Login CPF=98765432100 sucesso=True

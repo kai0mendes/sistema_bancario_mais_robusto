@@ -1,0 +1,373 @@
+{
+  "usuarios": [
+    {
+      "nome": "kaio",
+      "data_nascimento": "23/06/1999",
+      "cpf": "70995130442",
+      "endereco": "rua recife, 1 - recife - recife/pe",
+      "senha_hash": "pbkdf2:sha256:1000000$h7YDOxayjgaOF7VA$9ab6a107529dbdb08fcbf0be97495f83938610b01cd97432435cba43ad9ebfb4",
+      "email": null,
+      "telefone": null,
+      "notificacoes": [
+        {
+          "mensagem": "Recebida transferência de R$ 100.00 da conta 4",
+          "data": "2025-11-17T01:43:56.428606"
+        },
+        {
+          "mensagem": "Código de verificação: 818760",
+          "data": "2025-11-17T01:55:02.202942"
+        },
+        {
+          "mensagem": "Código de verificação: 389076",
+          "data": "2025-11-17T02:04:37.669846"
+        },
+        {
+          "mensagem": "Código de verificação: 126423",
+          "data": "2025-11-17T11:25:39.751036"
+        },
+        {
+          "mensagem": "Código de verificação: 398899",
+          "data": "2025-11-17T11:27:27.223085"
+        },
+        {
+          "mensagem": "Código de verificação: 960419",
+          "data": "2025-11-17T11:29:02.448704"
+        }
+      ]
+    },
+    {
+      "nome": "joaquina",
+      "data_nascimento": "10/05/1990",
+      "cpf": "12345678900",
+      "endereco": "rua joaquina mora aqui",
+      "senha_hash": "scrypt:32768:8:1$waFRFq5msdnZBSx4$e73bd4a2be2d5e4ed98a82ea7471dea2ffc83e87d1f7d408bdd5f3b881ffc168fcef7e591041ff6e345df028bb380614dd97ebc0c0a80f24b6b6794454835eca",
+      "email": null,
+      "telefone": null,
+      "notificacoes": []
+    },
+    {
+      "nome": "Kaio Vinicius Alves da Silva Mendes do Nascimento",
+      "data_nascimento": "23/06/1999",
+      "cpf": "709.951.304-42",
+      "endereco": "rua recife, 1 - recife - recife/pe",
+      "senha_hash": "scrypt:32768:8:1$RN1qAMG3528YlId8$677119664741ed222cdbeb17954b90b3f6855b0875c7c69b9ca3ec43baa01443ab89616c2c08e159f0884593b09ca0ebbc034d595c79dd093229f152dcea0ecd",
+      "email": null,
+      "telefone": null,
+      "notificacoes": []
+    },
+    {
+      "nome": "kaio",
+      "data_nascimento": "23/06/1999",
+      "cpf": "98765432198",
+      "endereco": "rua recife 17",
+      "senha_hash": "pbkdf2:sha256:1000000$zlsX4VFzkuwWyruj$a9d3ac20014d4bd850216f524c3e4a18379db0345d208f9d7421ab34ef918ae7",
+      "email": null,
+      "telefone": null,
+      "notificacoes": []
+    },
+    {
+      "nome": "Teste Usuario",
+      "data_nascimento": "01/01/1990",
+      "cpf": "11122233344",
+      "endereco": "Rua A, 123",
+      "senha_hash": "pbkdf2:sha256:1000000$CnSlSV4IDIVvNvwn$1da1ff442733f84b6c77ba2ed9af40393fc4afe7b5eb8dc2f61bb679620ac4a4",
+      "email": null,
+      "telefone": null,
+      "notificacoes": [
+        {
+          "mensagem": "Recebida transferência de R$ 100.00 da conta 6",
+          "data": "2025-11-17T02:10:53.620697"
+        }
+      ]
+    },
+    {
+      "nome": "JOsefe",
+      "data_nascimento": "23/06/1999",
+      "cpf": "12345678901",
+      "endereco": "rua recife 17",
+      "senha_hash": "pbkdf2:sha256:1000000$w6HjVDCHPK7NhZNu$f5f07ad9abcf9f759bc476adef8746efd9ad21727d5fd9df7133557f46f7adf1",
+      "email": null,
+      "telefone": null,
+      "notificacoes": [
+        {
+          "mensagem": "Recebida transferência de R$ 200.00 da conta 4",
+          "data": "2025-11-17T02:11:47.472009"
+        },
+        {
+          "mensagem": "Recebida transferência de R$ 200.00 da conta 8",
+          "data": "2025-11-17T11:30:39.442381"
+        }
+      ]
+    },
+    {
+      "nome": "Jurema",
+      "data_nascimento": "23/06/1999",
+      "cpf": "12345678902",
+      "endereco": "rua recife, 1 - recife - recife/pe",
+      "senha_hash": "pbkdf2:sha256:1000000$7usLo3H87UHHZjGP$5f6af687aa6543b97286c8dd03e185d4d41c44a9470de24994fa676cfe8cc3e9",
+      "email": null,
+      "telefone": null,
+      "notificacoes": []
+    },
+    {
+      "nome": "Josefa",
+      "data_nascimento": "11/02/1980",
+      "cpf": "98765432100",
+      "endereco": "rua recife, 1 - recife - recife/pe",
+      "senha_hash": "pbkdf2:sha256:1000000$LSPjR2BgWPY5JSoq$f8621d6e21e2016a4f1d3567ebd2796875eeab1f94e110dbf33f7938e2be5d7a",
+      "email": null,
+      "telefone": null,
+      "notificacoes": [
+        {
+          "mensagem": "Recebida transferência de R$ 100.00 da conta 7",
+          "data": "2025-11-17T11:32:09.265312"
+        }
+      ]
+    }
+  ],
+  "contas": [
+    {
+      "agencia": "0001",
+      "numero_conta": 1,
+      "cpf_titular": "70995130442",
+      "saldo": 900.0,
+      "limite_saque": 500.0,
+      "limite_saques_diarios": 10,
+      "saques_hoje": 1,
+      "ultima_operacao_data": "2025-11-17",
+      "extrato": [
+        {
+          "tipo": "deposito",
+          "valor": 1000.0,
+          "data": "2025-11-16T21:28:21.697204",
+          "descricao": null,
+          "id": null
+        },
+        {
+          "tipo": "saque",
+          "valor": 100.0,
+          "data": "2025-11-16T21:28:30.285858",
+          "descricao": null,
+          "id": null
+        },
+        {
+          "tipo": "saque",
+          "valor": 100.0,
+          "data": "2025-11-17T00:42:34.938402",
+          "descricao": "Transferência para 2",
+          "id": null
+        },
+        {
+          "tipo": "deposito",
+          "valor": 100.0,
+          "data": "2025-11-17T01:43:56.428462",
+          "descricao": "Transferência de 4",
+          "id": "676effa5-3b2d-41f6-a56d-dd144e4b0ad7"
+        }
+      ]
+    },
+    {
+      "agencia": "0001",
+      "numero_conta": 2,
+      "cpf_titular": "12345678900",
+      "saldo": 2100.0,
+      "limite_saque": 500.0,
+      "limite_saques_diarios": 10,
+      "saques_hoje": 0,
+      "ultima_operacao_data": "2025-11-17",
+      "extrato": [
+        {
+          "tipo": "deposito",
+          "valor": 1000.0,
+          "data": "2025-11-16T21:31:06.293064",
+          "descricao": null,
+          "id": null
+        },
+        {
+          "tipo": "deposito",
+          "valor": 1000.0,
+          "data": "2025-11-16T21:31:12.351678",
+          "descricao": null,
+          "id": null
+        },
+        {
+          "tipo": "deposito",
+          "valor": 100.0,
+          "data": "2025-11-17T00:42:34.938423",
+          "descricao": "Transferência de 1",
+          "id": null
+        }
+      ]
+    },
+    {
+      "agencia": "0001",
+      "numero_conta": 3,
+      "cpf_titular": "709.951.304-42",
+      "saldo": 0.0,
+      "limite_saque": 500.0,
+      "limite_saques_diarios": 10,
+      "saques_hoje": 0,
+      "ultima_operacao_data": null,
+      "extrato": []
+    },
+    {
+      "agencia": "0001",
+      "numero_conta": 4,
+      "cpf_titular": "98765432198",
+      "saldo": 500.0,
+      "limite_saque": 500.0,
+      "limite_saques_diarios": 10,
+      "saques_hoje": 1,
+      "ultima_operacao_data": "2025-11-17",
+      "extrato": [
+        {
+          "tipo": "deposito",
+          "valor": 1000.0,
+          "data": "2025-11-17T01:39:19.852340",
+          "descricao": null,
+          "id": "6018081b-f14f-42b3-93b5-2eba44cf8c1a"
+        },
+        {
+          "tipo": "saque",
+          "valor": 100.0,
+          "data": "2025-11-17T01:43:56.428323",
+          "descricao": "Transferência para 1",
+          "id": "f14375f1-2139-471f-a3e8-d8517587fac1"
+        },
+        {
+          "tipo": "saque",
+          "valor": 200.0,
+          "data": "2025-11-17T02:08:51.834399",
+          "descricao": null,
+          "id": "4a5b7afa-a648-4209-babb-77889e1206be"
+        },
+        {
+          "tipo": "saque",
+          "valor": 200.0,
+          "data": "2025-11-17T02:11:47.471895",
+          "descricao": "Transferência para 6",
+          "id": "c8835ef7-f570-46c6-8a61-381148c6e5bb"
+        }
+      ]
+    },
+    {
+      "agencia": "0001",
+      "numero_conta": 5,
+      "cpf_titular": "11122233344",
+      "saldo": 100.0,
+      "limite_saque": 500.0,
+      "limite_saques_diarios": 10,
+      "saques_hoje": 0,
+      "ultima_operacao_data": "2025-11-17",
+      "extrato": [
+        {
+          "tipo": "deposito",
+          "valor": 100.0,
+          "data": "2025-11-17T02:10:53.620662",
+          "descricao": "Transferência de 6",
+          "id": "b55212bc-0d57-4142-be61-3ec06d087771"
+        }
+      ]
+    },
+    {
+      "agencia": "0001",
+      "numero_conta": 6,
+      "cpf_titular": "12345678901",
+      "saldo": 1300.0,
+      "limite_saque": 500.0,
+      "limite_saques_diarios": 10,
+      "saques_hoje": 0,
+      "ultima_operacao_data": "2025-11-17",
+      "extrato": [
+        {
+          "tipo": "deposito",
+          "valor": 1000.0,
+          "data": "2025-11-17T02:10:44.007632",
+          "descricao": null,
+          "id": "b45195aa-8346-4a87-ae6d-988909199590"
+        },
+        {
+          "tipo": "saque",
+          "valor": 100.0,
+          "data": "2025-11-17T02:10:53.620605",
+          "descricao": "Transferência para 5",
+          "id": "31a1dcfa-7309-43fe-b36a-5771762c81dd"
+        },
+        {
+          "tipo": "deposito",
+          "valor": 200.0,
+          "data": "2025-11-17T02:11:47.471966",
+          "descricao": "Transferência de 4",
+          "id": "7f69ca80-9a91-49d7-87b9-af2ce424d5bc"
+        },
+        {
+          "tipo": "deposito",
+          "valor": 200.0,
+          "data": "2025-11-17T11:30:39.442350",
+          "descricao": "Transferência de 8",
+          "id": "bb665a5a-75ac-4739-8edb-33032d2cd221"
+        }
+      ]
+    },
+    {
+      "agencia": "0001",
+      "numero_conta": 7,
+      "cpf_titular": "12345678902",
+      "saldo": 400.0,
+      "limite_saque": 500.0,
+      "limite_saques_diarios": 10,
+      "saques_hoje": 0,
+      "ultima_operacao_data": "2025-11-17",
+      "extrato": [
+        {
+          "tipo": "deposito",
+          "valor": 500.0,
+          "data": "2025-11-17T11:25:19.486497",
+          "descricao": null,
+          "id": "d34f8a52-b7ad-4690-99d9-d2484523836e"
+        },
+        {
+          "tipo": "saque",
+          "valor": 100.0,
+          "data": "2025-11-17T11:32:09.265237",
+          "descricao": "Transferência para 8",
+          "id": "df653a96-545f-4b78-81c8-6cf35b3bdfb9"
+        }
+      ]
+    },
+    {
+      "agencia": "0001",
+      "numero_conta": 8,
+      "cpf_titular": "98765432100",
+      "saldo": 400.0,
+      "limite_saque": 500.0,
+      "limite_saques_diarios": 10,
+      "saques_hoje": 0,
+      "ultima_operacao_data": "2025-11-17",
+      "extrato": [
+        {
+          "tipo": "deposito",
+          "valor": 500.0,
+          "data": "2025-11-17T11:30:30.568879",
+          "descricao": null,
+          "id": "eaaa4df0-41c9-4611-b425-f4a6c8619c62"
+        },
+        {
+          "tipo": "saque",
+          "valor": 200.0,
+          "data": "2025-11-17T11:30:39.442267",
+          "descricao": "Transferência para 6",
+          "id": "c9efedf0-3c06-4cc4-9fad-bdeb89ca521e"
+        },
+        {
+          "tipo": "deposito",
+          "valor": 100.0,
+          "data": "2025-11-17T11:32:09.265279",
+          "descricao": "Transferência de 7",
+          "id": "16fbd17e-4d18-4625-9ac8-bd7d071e8934"
+        }
+      ]
+    }
+  ],
+  "proximo_numero_conta": 9
+}

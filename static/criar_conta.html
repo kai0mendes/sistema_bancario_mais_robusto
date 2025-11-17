@@ -1,0 +1,14 @@
+
+<!doctype html><html><head><meta charset="utf-8"><title>Criar conta</title><link rel="stylesheet" href="estilo.css"></head>
+<body><div class="container"><h2>Criar conta</h2>
+<label>CPF do titular<input id="cpf"></label>
+<button onclick="criar()">Criar conta</button>
+<p id="msg"></p>
+<script>
+async function criar(){
+  const payload = {cpf:document.getElementById('cpf').value};
+  const res = await fetch('/api/conta',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+  const j = await res.json();
+  document.getElementById('msg').innerText = j.mensagem || (j.sucesso? `Conta criada: ${j.numero_conta}` : 'Erro');
+}
+</script></div></body></html>

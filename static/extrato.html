@@ -1,0 +1,15 @@
+
+<!doctype html><html><head><meta charset="utf-8"><title>Extrato</title><link rel="stylesheet" href="estilo.css"></head>
+<body><div class="container"><h2>Extrato</h2>
+<label>Número da conta<input id="numero"></label>
+<button onclick="buscar()">Buscar</button>
+<pre id="resultado"></pre>
+<script>
+async function buscar(){
+  const numero = document.getElementById('numero').value;
+  const res = await fetch('/api/extrato/' + numero);
+  const j = await res.json();
+  if(!j.sucesso){ document.getElementById('resultado').innerText = j.mensagem || 'Erro'; return; }
+  document.getElementById('resultado').innerText = j.extrato.join('\n');
+}
+</script></div></body></html>

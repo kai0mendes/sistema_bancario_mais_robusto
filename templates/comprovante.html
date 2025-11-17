@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Comprovante de Transferência</h2>
+  <p>{{ mensagem }}</p>
+  <div>
+    <p><strong>Data:</strong> {{ tx_out.data }}</p>
+    {% if tx_out.id %}
+    <p><strong>Protocolo:</strong> {{ tx_out.id }}</p>
+    {% endif %}
+    <p><strong>Origem:</strong> Agência {{ conta_origem.agencia }} Conta {{ conta_origem.numero_conta }}</p>
+    <p><strong>Destino:</strong> Agência {{ conta_destino.agencia }} Conta {{ conta_destino.numero_conta }}</p>
+    <p><strong>Valor:</strong> R$ {{ '%.2f'|format(tx_out.valor) }}</p>
+    <p><strong>Descrição:</strong> {{ tx_out.descricao }}</p>
+  </div>
+  <div class="actions">
+    <a class="btn" href="{{ url_for('dashboard') }}">Voltar ao painel</a>
+    <a class="btn outline" href="{{ url_for('extrato') }}">Ver extrato</a>
+  </div>
+{% endblock %}

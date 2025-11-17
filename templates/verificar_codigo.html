@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Verificar código</h2>
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>CPF: <input name="cpf" value="{{ cpf or '' }}" required></label>
+    <label>Código: <input name="codigo" required></label>
+    <button type="submit">Verificar</button>
+  </form>
+{% endblock %}

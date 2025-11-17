@@ -1,0 +1,15 @@
+
+<!doctype html><html><head><meta charset="utf-8"><title>Depositar</title><link rel="stylesheet" href="estilo.css"></head>
+<body><div class="container"><h2>Depositar</h2>
+<label>Número da conta<input id="numero"></label>
+<label>Valor (use vírgula ou ponto)<input id="valor"></label>
+<button onclick="enviar()">Depositar</button>
+<p id="msg"></p>
+<script>
+async function enviar(){
+  const payload = {numero_conta:document.getElementById('numero').value, valor:document.getElementById('valor').value};
+  const res = await fetch('/api/depositar',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+  const j = await res.json();
+  document.getElementById('msg').innerText = j.mensagem || (j.sucesso? 'Depósito realizado' : 'Erro');
+}
+</script></div></body></html>
